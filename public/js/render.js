@@ -11,6 +11,11 @@ export function esc(str) {
     .replaceAll("'", "&#39;");
 }
 
+function resolveAsset(src) {
+  if (!src) return "./assets/hero-goa-sunset.jpg";
+  return src.startsWith("/assets/") ? `.${src}` : src;
+}
+
 const CROWD_COLOR = {
   quiet: "#2cc5b4",
   chill: "#36d399",
@@ -228,7 +233,7 @@ export function renderCards(places, savedIds, { onSelect, onToggleSave, onChecki
       return `
       <article class="spot-card">
         <div class="spot-media" data-open-detail="${esc(p.id)}">
-          <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" />
+          <img src="${esc(resolveAsset(p.image))}" alt="${esc(p.name)}" loading="lazy" />
           <div class="spot-media-scrim"></div>
           <div class="spot-media-top">
             <span class="cat-pill cat-${esc(p.category)}">${esc(CAT_LABELS[p.category] || p.category)} · ${esc(p.state || p.region)}</span>
@@ -406,7 +411,7 @@ export function renderDetailDrawer(place, placeCheckins, saved, nowDate, { onClo
 
   drawer.innerHTML = `
     <div class="drawer-hero">
-      <img src="${esc(place.image)}" alt="${esc(place.name)}" />
+      <img src="${esc(resolveAsset(place.image))}" alt="${esc(place.name)}" />
       <button class="drawer-close" id="closeDetailBtn" aria-label="Close">✕</button>
     </div>
     <div class="drawer-body">

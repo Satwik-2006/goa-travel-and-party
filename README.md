@@ -1,6 +1,8 @@
 # INDIA & GOA NOW — Real-Time Travel Places, Parties, Cafes & Instagram Handles
 
-A zero-dependency, full-stack real-time travel web app featuring **Goa's flagship travel spots, nightlife & cafes** alongside **all 28 Indian States and 8 Union Territories (93 destinations total)**, verified Instagram handles and hashtags, live Open-Meteo weather & sea telemetry, interactive OpenStreetMap radar, OpenStreetMap Overpass discovery, and real-time Server-Sent Events (SSE) crowd updates.
+**Live Website (GitHub Pages):** https://satwik-2006.github.io/goa-travel-and-party/
+
+A zero-dependency, full-stack real-time travel web app featuring **Goa's flagship travel spots, nightlife & cafes** alongside **all 28 Indian States and 8 Union Territories (93 destinations total)**, verified Instagram handles and hashtags, live Open-Meteo weather & sea telemetry, interactive OpenStreetMap radar, OpenStreetMap Overpass discovery, and real-time updates (SSE locally with `server.py`, or direct browser Open-Meteo + Overpass + `BroadcastChannel` + `localStorage` on GitHub Pages!).
 
 ## Key Features
 - **Real-Time Backend (`server.py`)** — Pure Python 3 standard library HTTP + SSE + SQLite server:

@@ -375,7 +375,7 @@ button {
 .hero-media {
   position: absolute;
   inset: 0;
-  background: url("/assets/hero-goa-sunset.jpg") center 55% / cover no-repeat;
+  background: url("./assets/hero-goa-sunset.jpg") center 55% / cover no-repeat;
   transform: scale(1.03);
 }
 

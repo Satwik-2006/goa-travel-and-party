@@ -687,7 +687,7 @@ async function boot() {
   stopStream = connectLiveStream({
     onConnected: (msg) => {
       state.listeners = msg.listeners || 1;
-      setStreamBadge("live", "Live SSE");
+      setStreamBadge("live", msg.mode === "static-live" ? "Live Web" : "Live SSE");
       renderAll();
     },
     onHeartbeat: (msg) => {
