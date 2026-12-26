@@ -1,0 +1,5570 @@
+{
+  "meta": {
+    "season": "Peak Winter · Dec 2026 – Jan 2027",
+    "states_covered": 28,
+    "uts_covered": 8,
+    "total_destinations": 93,
+    "region_bounds": {
+      "all": {
+        "label": "All India",
+        "center": [
+          22.4,
+          79.4
+        ],
+        "zoom": 5
+      },
+      "goa": {
+        "label": "Goa Live",
+        "center": [
+          15.37,
+          73.91
+        ],
+        "zoom": 10
+      },
+      "north": {
+        "label": "North & Himalayas",
+        "center": [
+          29.4,
+          76.8
+        ],
+        "zoom": 6
+      },
+      "west": {
+        "label": "West India",
+        "center": [
+          20.8,
+          72.5
+        ],
+        "zoom": 6
+      },
+      "south": {
+        "label": "South India",
+        "center": [
+          13.0,
+          77.5
+        ],
+        "zoom": 6
+      },
+      "east": {
+        "label": "East India",
+        "center": [
+          22.8,
+          86.2
+        ],
+        "zoom": 6
+      },
+      "northeast": {
+        "label": "Northeast",
+        "center": [
+          25.6,
+          92.2
+        ],
+        "zoom": 7
+      },
+      "central": {
+        "label": "Central India",
+        "center": [
+          22.0,
+          80.5
+        ],
+        "zoom": 6
+      },
+      "islands": {
+        "label": "Islands",
+        "center": [
+          11.6,
+          82.8
+        ],
+        "zoom": 5
+      }
+    }
+  },
+  "advisories": [
+    {
+      "id": "adv-curfew",
+      "severity": "important",
+      "tag": "Goa Nightlife Rule",
+      "title": "Midnight outdoor sound curfew applies across coastal Goa",
+      "body": "Open-air speakers typically wind down by 12:00 AM unless moved into sound-proofed indoor rooms. Plan NYE jumps accordingly."
+    },
+    {
+      "id": "adv-winter",
+      "severity": "info",
+      "tag": "Pan-India Peak Season",
+      "title": "Dec 2026: Snow peaks, desert Utsav & Sunburn in Mumbai",
+      "body": "Gulmarg/Manali/Sela see snow advisories; Rann Utsav & Goa NYE (HillTop, Thalassa, Raeeth) peak now; Sunburn flagship moved to Mumbai."
+    },
+    {
+      "id": "adv-permits",
+      "severity": "warn",
+      "tag": "Permits & Traffic",
+      "title": "ILP / ePermits for Northeast, Ladakh, Andamans & Lakshadweep",
+      "body": "Arrange Inner Line & ferry permits early in December. Expect heavy evening traffic in Vagator–Anjuna, Indiranagar, and Park Street."
+    }
+  ],
+  "state_tourism": [
+    {
+      "name": "Andhra Pradesh",
+      "kind": "State",
+      "zone": "south",
+      "handle": "aptourismofficial",
+      "verified_note": "Official state tourism handle",
+      "tag": "AndhraPradeshTourism",
+      "handle_url": "https://www.instagram.com/aptourismofficial/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/andhrapradeshtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "arunachaltsm",
+      "verified_note": "Arunachal Tourism Official",
+      "tag": "ArunachalPradesh",
+      "handle_url": "https://www.instagram.com/arunachaltsm/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/arunachalpradesh/",
+      "destination_count": 1
+    },
+    {
+      "name": "Assam",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "assamtourism_official",
+      "verified_note": "Official state tourism handle",
+      "tag": "AwesomeAssam",
+      "handle_url": "https://www.instagram.com/assamtourism_official/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/awesomeassam/",
+      "destination_count": 1
+    },
+    {
+      "name": "Bihar",
+      "kind": "State",
+      "zone": "east",
+      "handle": "tourismbihargov",
+      "verified_note": "Official Bihar Tourism handle",
+      "tag": "BlissfulBihar",
+      "handle_url": "https://www.instagram.com/tourismbihargov/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/blissfulbihar/",
+      "destination_count": 1
+    },
+    {
+      "name": "Chhattisgarh",
+      "kind": "State",
+      "zone": "central",
+      "handle": "incredibleindia",
+      "verified_note": "National hub (use #GoChhattisgarh)",
+      "tag": "GoChhattisgarh",
+      "handle_url": "https://www.instagram.com/incredibleindia/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/gochhattisgarh/",
+      "destination_count": 1
+    },
+    {
+      "name": "Goa",
+      "kind": "State",
+      "zone": "goa",
+      "handle": "goatourism",
+      "verified_note": "GTDC official tourism handle",
+      "tag": "GoaTourism",
+      "handle_url": "https://www.instagram.com/goatourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/goatourism/",
+      "destination_count": 34
+    },
+    {
+      "name": "Gujarat",
+      "kind": "State",
+      "zone": "west",
+      "handle": "gujarattourism",
+      "verified_note": "Official Gujarat Tourism handle",
+      "tag": "GujaratTourism",
+      "handle_url": "https://www.instagram.com/gujarattourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/gujarattourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Haryana",
+      "kind": "State",
+      "zone": "north",
+      "handle": "haryanatourism.official",
+      "verified_note": "Official Haryana Tourism handle",
+      "tag": "HaryanaTourism",
+      "handle_url": "https://www.instagram.com/haryanatourism.official/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/haryanatourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Himachal Pradesh",
+      "kind": "State",
+      "zone": "north",
+      "handle": "himachaltourism",
+      "verified_note": "Official state tourism handle",
+      "tag": "HimachalPradesh",
+      "handle_url": "https://www.instagram.com/himachaltourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/himachalpradesh/",
+      "destination_count": 3
+    },
+    {
+      "name": "Jharkhand",
+      "kind": "State",
+      "zone": "east",
+      "handle": "jharkhandtourism",
+      "verified_note": "Official Jharkhand Tourism handle",
+      "tag": "JharkhandTourism",
+      "handle_url": "https://www.instagram.com/jharkhandtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/jharkhandtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Karnataka",
+      "kind": "State",
+      "zone": "south",
+      "handle": "karnatakatourism",
+      "verified_note": "One State, Many Worlds",
+      "tag": "KarnatakaTourism",
+      "handle_url": "https://www.instagram.com/karnatakatourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/karnatakatourism/",
+      "destination_count": 4
+    },
+    {
+      "name": "Kerala",
+      "kind": "State",
+      "zone": "south",
+      "handle": "keralatourism",
+      "verified_note": "God's Own Country",
+      "tag": "KeralaTourism",
+      "handle_url": "https://www.instagram.com/keralatourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/keralatourism/",
+      "destination_count": 4
+    },
+    {
+      "name": "Madhya Pradesh",
+      "kind": "State",
+      "zone": "central",
+      "handle": "mptourism",
+      "verified_note": "Heart of Incredible India",
+      "tag": "MPTourism",
+      "handle_url": "https://www.instagram.com/mptourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/mptourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Maharashtra",
+      "kind": "State",
+      "zone": "west",
+      "handle": "maharashtratourism",
+      "verified_note": "Official MTDC handle",
+      "tag": "MaharashtraUnlimited",
+      "handle_url": "https://www.instagram.com/maharashtratourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/maharashtraunlimited/",
+      "destination_count": 5
+    },
+    {
+      "name": "Manipur",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "manipurtourism",
+      "verified_note": "Official Manipur Tourism handle",
+      "tag": "ManipurTourism",
+      "handle_url": "https://www.instagram.com/manipurtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/manipurtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Meghalaya",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "meghalayatourism",
+      "verified_note": "Official Meghalaya Tourism handle",
+      "tag": "MeghalayaTourism",
+      "handle_url": "https://www.instagram.com/meghalayatourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/meghalayatourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Mizoram",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "mizoramtourism",
+      "verified_note": "Official Mizoram Tourism handle",
+      "tag": "MizoramTourism",
+      "handle_url": "https://www.instagram.com/mizoramtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/mizoramtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Nagaland",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "nagalandtourism",
+      "verified_note": "Land of Festivals",
+      "tag": "NagalandTourism",
+      "handle_url": "https://www.instagram.com/nagalandtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/nagalandtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Odisha",
+      "kind": "State",
+      "zone": "east",
+      "handle": "odishatourism_",
+      "verified_note": "India's Best Kept Secret",
+      "tag": "OdishaTourism",
+      "handle_url": "https://www.instagram.com/odishatourism_/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/odishatourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Punjab",
+      "kind": "State",
+      "zone": "north",
+      "handle": "punjabtourism_",
+      "verified_note": "Official Punjab Tourism handle",
+      "tag": "PunjabTourism",
+      "handle_url": "https://www.instagram.com/punjabtourism_/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/punjabtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Rajasthan",
+      "kind": "State",
+      "zone": "north",
+      "handle": "rajasthan_tourism",
+      "verified_note": "Official Rajasthan Tourism handle",
+      "tag": "RajasthanTourism",
+      "handle_url": "https://www.instagram.com/rajasthan_tourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/rajasthantourism/",
+      "destination_count": 4
+    },
+    {
+      "name": "Sikkim",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "tourism_sikkim",
+      "verified_note": "Official Sikkim Tourism handle",
+      "tag": "SikkimTourism",
+      "handle_url": "https://www.instagram.com/tourism_sikkim/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/sikkimtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Tamil Nadu",
+      "kind": "State",
+      "zone": "south",
+      "handle": "tntourismofficial",
+      "verified_note": "Enchanting Tamil Nadu",
+      "tag": "TamilNaduTourism",
+      "handle_url": "https://www.instagram.com/tntourismofficial/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/tamilnadutourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Telangana",
+      "kind": "State",
+      "zone": "south",
+      "handle": "t_tourism",
+      "verified_note": "Official Telangana Tourism handle",
+      "tag": "TelanganaTourism",
+      "handle_url": "https://www.instagram.com/t_tourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/telanganatourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Tripura",
+      "kind": "State",
+      "zone": "northeast",
+      "handle": "tripuratourism",
+      "verified_note": "Official Tripura Tourism handle",
+      "tag": "TripuraTourism",
+      "handle_url": "https://www.instagram.com/tripuratourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/tripuratourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Uttar Pradesh",
+      "kind": "State",
+      "zone": "north",
+      "handle": "uttarpradeshtourism",
+      "verified_note": "Official UP Tourism handle",
+      "tag": "UPTourism",
+      "handle_url": "https://www.instagram.com/uttarpradeshtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/uptourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Uttarakhand",
+      "kind": "State",
+      "zone": "north",
+      "handle": "uttarakhand_tourismofficial",
+      "verified_note": "Simply Heaven",
+      "tag": "UttarakhandTourism",
+      "handle_url": "https://www.instagram.com/uttarakhand_tourismofficial/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/uttarakhandtourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "West Bengal",
+      "kind": "State",
+      "zone": "east",
+      "handle": "wbtourismofficial",
+      "verified_note": "Experience Bengal",
+      "tag": "ExperienceBengal",
+      "handle_url": "https://www.instagram.com/wbtourismofficial/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/experiencebengal/",
+      "destination_count": 3
+    },
+    {
+      "name": "Andaman & Nicobar",
+      "kind": "UT",
+      "zone": "islands",
+      "handle": "visitandamans",
+      "verified_note": "A&N Directorate of Tourism",
+      "tag": "AndamanIslands",
+      "handle_url": "https://www.instagram.com/visitandamans/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/andamanislands/",
+      "destination_count": 1
+    },
+    {
+      "name": "Chandigarh",
+      "kind": "UT",
+      "zone": "north",
+      "handle": "chandigarhtourism",
+      "verified_note": "Official Chandigarh Tourism handle",
+      "tag": "ChandigarhTourism",
+      "handle_url": "https://www.instagram.com/chandigarhtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/chandigarhtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Dadra & Nagar Haveli and Daman & Diu",
+      "kind": "UT",
+      "zone": "west",
+      "handle": "incredibleindia",
+      "verified_note": "Official portal: dnhddtourism.in",
+      "tag": "DiuTourism",
+      "handle_url": "https://www.instagram.com/incredibleindia/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/diutourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Delhi",
+      "kind": "UT",
+      "zone": "north",
+      "handle": "delhitourism.official",
+      "verified_note": "Official Delhi Tourism handle",
+      "tag": "DelhiTourism",
+      "handle_url": "https://www.instagram.com/delhitourism.official/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/delhitourism/",
+      "destination_count": 2
+    },
+    {
+      "name": "Jammu & Kashmir",
+      "kind": "UT",
+      "zone": "north",
+      "handle": "jktourismofficial",
+      "verified_note": "Official J&K Tourism handle",
+      "tag": "KashmirTourism",
+      "handle_url": "https://www.instagram.com/jktourismofficial/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/kashmirtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Ladakh",
+      "kind": "UT",
+      "zone": "north",
+      "handle": "lehladakhtourism",
+      "verified_note": "Official Leh Ladakh Tourism handle",
+      "tag": "LadakhTourism",
+      "handle_url": "https://www.instagram.com/lehladakhtourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/ladakhtourism/",
+      "destination_count": 1
+    },
+    {
+      "name": "Lakshadweep",
+      "kind": "UT",
+      "zone": "islands",
+      "handle": "lakshadweeptourism",
+      "verified_note": "Official Lakshadweep Tourism handle",
+      "tag": "Lakshadweep",
+      "handle_url": "https://www.instagram.com/lakshadweeptourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/lakshadweep/",
+      "destination_count": 1
+    },
+    {
+      "name": "Puducherry",
+      "kind": "UT",
+      "zone": "south",
+      "handle": "puducherry_tourism",
+      "verified_note": "Give Time a Break",
+      "tag": "PuducherryTourism",
+      "handle_url": "https://www.instagram.com/puducherry_tourism/",
+      "hashtag_url": "https://www.instagram.com/explore/tags/puducherrytourism/",
+      "destination_count": 1
+    }
+  ],
+  "places": [
+    {
+      "id": "hilltop-vagator",
+      "name": "HillTop Goa",
+      "category": "party",
+      "subcategory": "Open-Air Trance",
+      "region": "goa",
+      "area": "Vagator",
+      "lat": 15.5983,
+      "lng": 73.7429,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "16:00",
+          "23:55"
+        ],
+        "days": {
+          "sun": [
+            "16:00",
+            "23:55"
+          ],
+          "fri": [
+            "18:00",
+            "23:55"
+          ],
+          "sat": [
+            "18:00",
+            "23:55"
+          ]
+        },
+        "schedule_note": "Legendary Sunday open-air sessions + NYE multi-day gatherings"
+      },
+      "best_window": "Sun 5:30 PM – 10:30 PM",
+      "peak_hours": [
+        18,
+        22
+      ],
+      "tags": [
+        "Psy-Trance",
+        "Open Air",
+        "Iconic",
+        "NYE Hotspot"
+      ],
+      "vibe_summary": "The temple of Goa's psychedelic and progressive trance movement beneath glowing coconut palms and neon UV decor.",
+      "insider_tip": "Buy phase-1 passes early for late-December nights. Gates move quickly before 7 PM; ride in from the back road to skip the main Vagator bottleneck.",
+      "dress_code": "Boho / Festival casual",
+      "entry_note": "Ticketed events in Dec · ₹1,500–₹4,500+",
+      "baseline_crowd": 82,
+      "wait_mins_base": 20,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5983,73.7429",
+        "search": "https://www.google.com/search?q=HillTop+Goa+events+tickets"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "hilltopgoa",
+        "url": "https://www.instagram.com/hilltopgoa/",
+        "kind": "official_venue",
+        "hashtag": "HillTopGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/hilltopgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "thalassa-ashwem",
+      "name": "Thalassa Beach Boutique Resort",
+      "category": "party",
+      "subcategory": "Beach Club",
+      "region": "goa",
+      "area": "Ashwem / Siolim",
+      "lat": 15.6512,
+      "lng": 73.7196,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "12:00",
+          "01:30"
+        ],
+        "schedule_note": "Sunset taverna transitioning into deep-house beachfront nights"
+      },
+      "best_window": "4:30 PM – 11:30 PM",
+      "peak_hours": [
+        17,
+        23
+      ],
+      "tags": [
+        "Sunset",
+        "Melodic House",
+        "Greek",
+        "Beachfront"
+      ],
+      "vibe_summary": "Whitewashed Greek aesthetics on Ashwem sands hosting iconic sunset sessions, fire shows, and Anjunadeep Open Air on Dec 31.",
+      "insider_tip": "Reserve cliffside/front-row tables days ahead during Christmas–NYE week. Arrive by 4:15 PM for golden-hour lighting.",
+      "dress_code": "Resort chic / Smart casual",
+      "entry_note": "Cover charge or table min spend on event nights",
+      "baseline_crowd": 88,
+      "wait_mins_base": 25,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6512,73.7196",
+        "search": "https://www.google.com/search?q=Thalassa+Beach+Goa+Ashwem+events"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "thalassabeachgoa",
+        "url": "https://www.instagram.com/thalassabeachgoa/",
+        "kind": "official_venue",
+        "hashtag": "ThalassaGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/thalassagoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "raeeth-vagator",
+      "name": "Raeeth",
+      "category": "party",
+      "subcategory": "Luxury Nightclub",
+      "region": "goa",
+      "area": "Vagator",
+      "lat": 15.6022,
+      "lng": 73.7405,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "19:00",
+          "03:30"
+        ],
+        "schedule_note": "High-production indoor & courtyard club nights till late"
+      },
+      "best_window": "11:00 PM – 2:30 AM",
+      "peak_hours": [
+        23,
+        2
+      ],
+      "tags": [
+        "Techno",
+        "Commercial House",
+        "LED Stage",
+        "Late Night"
+      ],
+      "vibe_summary": "Vagator's flagship luxury supper-club and late-night rave venue featuring massive LED visuals and international touring DJs.",
+      "insider_tip": "Since sound moves inside past midnight, Raeeth stays loud and packed long after outdoor shacks wrap up.",
+      "dress_code": "Smart casual (closed shoes preferred for men)",
+      "entry_note": "Couples/stag cover varies by headliner",
+      "baseline_crowd": 79,
+      "wait_mins_base": 20,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6022,73.7405",
+        "search": "https://www.google.com/search?q=Raeeth+Goa+Vagator+tickets"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "raeethgoa",
+        "url": "https://www.instagram.com/raeethgoa/",
+        "kind": "official_venue",
+        "hashtag": "RaeethGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/raeethgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "chronicle-vagator",
+      "name": "Chronicle Cliff Club",
+      "category": "party",
+      "subcategory": "Cliff Club",
+      "region": "goa",
+      "area": "Small Vagator",
+      "lat": 15.5956,
+      "lng": 73.7367,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "17:00",
+          "03:00"
+        ],
+        "schedule_note": "Open-air cliff terrace sunset into techno night"
+      },
+      "best_window": "6:00 PM – 1:00 AM",
+      "peak_hours": [
+        20,
+        1
+      ],
+      "tags": [
+        "Cliffside",
+        "House & Techno",
+        "Sunset",
+        "Visuals"
+      ],
+      "vibe_summary": "Multi-level open-air terrace perched over Ozran Beach with crashing waves below and booming melodic-techno production.",
+      "insider_tip": "Steps down can get slick at night—wear sturdy shoes and stay near the middle deck for the cleanest acoustics.",
+      "dress_code": "Beach chic / Smart casual",
+      "entry_note": "₹1,000–₹3,000 cover on weekends & Dec week",
+      "baseline_crowd": 74,
+      "wait_mins_base": 15,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5956,73.7367",
+        "search": "https://www.google.com/search?q=Chronicle+Goa+Vagator+events"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "chroniclegoa",
+        "url": "https://www.instagram.com/chroniclegoa/",
+        "kind": "official_venue",
+        "hashtag": "ChronicleGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/chroniclegoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "curlies-anjuna",
+      "name": "Curlies Beach Shack",
+      "category": "party",
+      "subcategory": "Beach Shack",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5734,
+      "lng": 73.741,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$",
+      "rating": 4.4,
+      "hours": {
+        "default": [
+          "08:30",
+          "03:00"
+        ],
+        "schedule_note": "All-day beach shack transforming into multi-floor club at night"
+      },
+      "best_window": "5:30 PM – 1:30 AM",
+      "peak_hours": [
+        21,
+        2
+      ],
+      "tags": [
+        "On the Sand",
+        "Trance",
+        "Techno",
+        "Casual"
+      ],
+      "vibe_summary": "Anjuna's quintessential multi-level beachfront institution—lazy sea-facing beanbags by day, pulsing basslines and psy beats after dark.",
+      "insider_tip": "Head upstairs past 10 PM when the indoor-terrace DJ room opens up. Flip-flops totally welcome.",
+      "dress_code": "Ultra casual / Beachwear",
+      "entry_note": "Free daytime · Occasional night cover in Dec",
+      "baseline_crowd": 76,
+      "wait_mins_base": 10,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5734,73.7410",
+        "search": "https://www.google.com/search?q=Curlies+Anjuna+Beach+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goacurlies",
+        "url": "https://www.instagram.com/goacurlies/",
+        "kind": "official_venue",
+        "hashtag": "CurliesAnjuna",
+        "hashtag_url": "https://www.instagram.com/explore/tags/curliesanjuna/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "shiva-valley-anjuna",
+      "name": "Shiva Valley",
+      "category": "party",
+      "subcategory": "Psy-Trance Shack",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5729,
+      "lng": 73.7413,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "11:00",
+          "23:30"
+        ],
+        "days": {
+          "tue": [
+            "16:00",
+            "04:00"
+          ]
+        },
+        "schedule_note": "Famous Tuesday Night Psy-Trance sessions run till dawn"
+      },
+      "best_window": "Tue 8:00 PM – 2:30 AM",
+      "peak_hours": [
+        22,
+        2
+      ],
+      "tags": [
+        "Tuesday Ritual",
+        "Psy-Trance",
+        "Raw Energy",
+        "Beachfront"
+      ],
+      "vibe_summary": "The rawest surviving strand of classic 90s Goa trance culture—packed shoulder-to-shoulder under palm canopies on Tuesday nights.",
+      "insider_tip": "Keep valuables minimal on packed Tuesday nights. Arrive before 9 PM to grab a clear sightline of the console.",
+      "dress_code": "Festival casual",
+      "entry_note": "Free / small gate fee on peak Tuesdays",
+      "baseline_crowd": 68,
+      "wait_mins_base": 15,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5729,73.7413",
+        "search": "https://www.google.com/search?q=Shiva+Valley+Anjuna+Tuesday"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "shivavalleyofficial",
+        "url": "https://www.instagram.com/shivavalleyofficial/",
+        "kind": "official_venue",
+        "hashtag": "ShivaValleyGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/shivavalleygoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "salud-vagator",
+      "name": "Salud Kitchen & Lounge",
+      "category": "party",
+      "subcategory": "Sunrise Afters",
+      "region": "goa",
+      "area": "Ozran, Vagator",
+      "lat": 15.5939,
+      "lng": 73.7381,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "16:00",
+          "05:00"
+        ],
+        "schedule_note": "Notorious late-night techno migration into sunrise hours"
+      },
+      "best_window": "1:00 AM – 4:30 AM",
+      "peak_hours": [
+        1,
+        4
+      ],
+      "tags": [
+        "After-Party",
+        "Underground Techno",
+        "Cocktails",
+        "Sunrise"
+      ],
+      "vibe_summary": "Where North Goa's techno faithful migrate when midnight venues close—crisp sound system, dim red lighting, and deep morning grooves.",
+      "insider_tip": "Still pumping when the rest of Vagator cools down; pre-arrange your cab back before your battery dips.",
+      "dress_code": "Smart casual",
+      "entry_note": "₹1,000–₹2,500 cover post-midnight",
+      "baseline_crowd": 72,
+      "wait_mins_base": 12,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5939,73.7381",
+        "search": "https://www.google.com/search?q=Salud+Goa+Vagator+events"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "saludgoa",
+        "url": "https://www.instagram.com/saludgoa/",
+        "kind": "official_venue",
+        "hashtag": "SaludGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/saludgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "9bar-vagator",
+      "name": "9Bar Goa",
+      "category": "party",
+      "subcategory": "Underground Cliff Bar",
+      "region": "goa",
+      "area": "Small Vagator",
+      "lat": 15.5945,
+      "lng": 73.7364,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "18:00",
+          "04:00"
+        ],
+        "schedule_note": "Iconic open-air cliff psy & techno late spot"
+      },
+      "best_window": "11:30 PM – 3:00 AM",
+      "peak_hours": [
+        23,
+        3
+      ],
+      "tags": [
+        "Old School Goa",
+        "Psy",
+        "Cliff View",
+        "Late Night"
+      ],
+      "vibe_summary": "A beloved Vagator cliffside outpost blending sunset chill with unapologetic underground psy and techno late into the night.",
+      "insider_tip": "Pair a sunset drink at Eva or Chapora with a late-night walk over to 9Bar when the bass picks up.",
+      "dress_code": "Casual",
+      "entry_note": "Walk-in / ticketed on peak Dec nights",
+      "baseline_crowd": 64,
+      "wait_mins_base": 10,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5945,73.7364",
+        "search": "https://www.google.com/search?q=9Bar+Goa+Vagator"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "9bar.goa",
+        "url": "https://www.instagram.com/9bar.goa/",
+        "kind": "official_venue",
+        "hashtag": "9BarGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/9bargoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "club-cubana-arpora",
+      "name": "Club Cubana",
+      "category": "party",
+      "subcategory": "Hilltop Superclub",
+      "region": "goa",
+      "area": "Arpora",
+      "lat": 15.5653,
+      "lng": 73.7686,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.3,
+      "hours": {
+        "default": [
+          "21:30",
+          "03:30"
+        ],
+        "schedule_note": "Iconic multi-tier pool club atop Arpora Hill"
+      },
+      "best_window": "11:30 PM – 2:45 AM",
+      "peak_hours": [
+        23,
+        2
+      ],
+      "tags": [
+        "Poolside",
+        "Open Air",
+        "EDM & Bollywood",
+        "High Energy"
+      ],
+      "vibe_summary": "The famous 'Nightclub in the Sky' perched atop Arpora Hill with glowing neon pool decks, sweeping views, and relentless dance energy.",
+      "insider_tip": "Note: Venue operations have faced intermittent closures—always verify live status on Instagram or local party listings before heading up Arpora Hill.",
+      "dress_code": "Clubwear / Smart casual",
+      "entry_note": "Cover includes drinks on select nights",
+      "baseline_crowd": 80,
+      "wait_mins_base": 25,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5653,73.7686",
+        "search": "https://www.google.com/search?q=Club+Cubana+Goa+Arpora"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ClubCubanaGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/clubcubanagoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "soro-assagao",
+      "name": "Soro – The Village Pub",
+      "category": "party",
+      "subcategory": "Cocktail & Live Music",
+      "region": "goa",
+      "area": "Assagao",
+      "lat": 15.5998,
+      "lng": 73.7764,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "18:00",
+          "02:30"
+        ],
+        "schedule_note": "Live bands, salsa nights & vinyl DJ sets in an old tile factory"
+      },
+      "best_window": "9:30 PM – 1:00 AM",
+      "peak_hours": [
+        21,
+        1
+      ],
+      "tags": [
+        "Live Music",
+        "Cocktails",
+        "Salsa",
+        "Heritage Vibe"
+      ],
+      "vibe_summary": "Converted Goan roof-tile factory with buzzing courtyard energy, killer cocktails, funk/afrobeat DJs, and a warmly mixed local crowd.",
+      "insider_tip": "Ideal warm-up stop before heading into Vagator, or stay all night for great acoustics and zero tourist-trap cheese.",
+      "dress_code": "Smart casual",
+      "entry_note": "Free early / small cover on peak live nights",
+      "baseline_crowd": 69,
+      "wait_mins_base": 10,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5998,73.7764",
+        "search": "https://www.google.com/search?q=Soro+Village+Pub+Assagao+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "sorothevillagepub",
+        "url": "https://www.instagram.com/sorothevillagepub/",
+        "kind": "official_venue",
+        "hashtag": "SoroAssagao",
+        "hashtag_url": "https://www.instagram.com/explore/tags/soroassagao/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "leopard-valley-south",
+      "name": "Leopard Valley",
+      "category": "party",
+      "subcategory": "Jungle Open-Air",
+      "region": "goa",
+      "area": "Agonda / Palolem",
+      "lat": 15.0289,
+      "lng": 74.0007,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "20:00",
+          "03:00"
+        ],
+        "days": {
+          "fri": [
+            "21:00",
+            "04:00"
+          ],
+          "sat": [
+            "21:00",
+            "04:00"
+          ]
+        },
+        "schedule_note": "Open-air jungle amphitheatre hosting South Goa's biggest parties"
+      },
+      "best_window": "Fri/Sat 11:00 PM – 3:00 AM",
+      "peak_hours": [
+        23,
+        2
+      ],
+      "tags": [
+        "South Goa",
+        "Jungle Club",
+        "Lasers",
+        "Techno"
+      ],
+      "vibe_summary": "Carved inside a quarry between Agonda and Palolem, Leopard Valley brings massive laser stages and booming techno under deep South Goa jungle canopy.",
+      "insider_tip": "Book a two-way driver from Palolem or Agonda before heading in—mobile signal dips inside the valley.",
+      "dress_code": "Festival casual",
+      "entry_note": "Ticketed peak nights · ₹1,000–₹2,500",
+      "baseline_crowd": 62,
+      "wait_mins_base": 12,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0289,74.0007",
+        "search": "https://www.google.com/search?q=Leopard+Valley+Goa+events"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "leopardvalleygoa",
+        "url": "https://www.instagram.com/leopardvalleygoa/",
+        "kind": "official_venue",
+        "hashtag": "LeopardValleyGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/leopardvalleygoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "eva-cafe-anjuna",
+      "name": "Eva Café",
+      "category": "cafe",
+      "subcategory": "Cliffside Cafe",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5819,
+      "lng": 73.7368,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "09:00",
+          "19:00"
+        ],
+        "schedule_note": "Open daily · closes shortly after golden sunset"
+      },
+      "best_window": "9:15 AM – 11:00 AM or 5:00 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Sea View",
+        "Sunset",
+        "Mediterranean",
+        "Shakshuka"
+      ],
+      "vibe_summary": "Blue-and-white cliffside sanctuary overlooking the Arabian Sea—beloved for green shakshuka, smoothie bowls, and golden-hour serenity.",
+      "insider_tip": "Arrive by 9:15 AM for a breezy morning table, or 4:45 PM before the sunset line forms down the steps.",
+      "wifi": "Moderate (better for vibes than calls)",
+      "baseline_crowd": 78,
+      "wait_mins_base": 20,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5819,73.7368",
+        "search": "https://www.google.com/search?q=Eva+Cafe+Anjuna+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "evacafegoa",
+        "url": "https://www.instagram.com/evacafegoa/",
+        "kind": "official_venue",
+        "hashtag": "EvaCafeGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/evacafegoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "artjuna-anjuna",
+      "name": "Artjuna Café",
+      "category": "cafe",
+      "subcategory": "Garden Brunch & Nomad",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5829,
+      "lng": 73.7495,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "07:30",
+          "22:30"
+        ],
+        "schedule_note": "All-day garden cafe, bakery, boutique & yoga compound"
+      },
+      "best_window": "8:00 AM – 12:00 PM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "Garden",
+        "Work Friendly",
+        "Healthy",
+        "Bakery"
+      ],
+      "vibe_summary": "Sprawling bohemian garden under mango trees with strong espresso, Middle Eastern platters, community bulletin boards, and easy social buzz.",
+      "insider_tip": "Grab the corner veranda tables near the boutique if working on a laptop. Don't skip the iced cold brew and freshly baked tahini cookies.",
+      "wifi": "Fast & reliable",
+      "baseline_crowd": 64,
+      "wait_mins_base": 8,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5829,73.7495",
+        "search": "https://www.google.com/search?q=Artjuna+Cafe+Anjuna+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "artjunagoa",
+        "url": "https://www.instagram.com/artjunagoa/",
+        "kind": "official_venue",
+        "hashtag": "ArtjunaGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/artjunagoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "baba-au-rhum-anjuna",
+      "name": "Baba Au Rhum",
+      "category": "cafe",
+      "subcategory": "French Bakery",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5835,
+      "lng": 73.7582,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "09:00",
+          "22:30"
+        ],
+        "schedule_note": "Open-air bamboo bakery & tropical courtyard"
+      },
+      "best_window": "9:30 AM – 1:00 PM",
+      "peak_hours": [
+        11,
+        14
+      ],
+      "tags": [
+        "Croissants",
+        "Burgers",
+        "Artisan Bread",
+        "Paddy View"
+      ],
+      "vibe_summary": "Legendary French-style open-air bakery famed across Goa for buttery almond croissants, crisp sourdough sandwiches, and lush tropical shade.",
+      "insider_tip": "Croissants sell out fast on Sunday mornings—ask the baker about the next warm batch before settling in.",
+      "wifi": "Good",
+      "baseline_crowd": 66,
+      "wait_mins_base": 12,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5835,73.7582",
+        "search": "https://www.google.com/search?q=Baba+Au+Rhum+Anjuna+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "babaaurhum",
+        "url": "https://www.instagram.com/babaaurhum/",
+        "kind": "official_venue",
+        "hashtag": "BabaAuRhumGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/babaaurhumgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "gshot-assagao",
+      "name": "G-Shot Coffee Roastery & Café",
+      "category": "cafe",
+      "subcategory": "Specialty Roastery",
+      "region": "goa",
+      "area": "Assagao",
+      "lat": 15.6038,
+      "lng": 73.7689,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "19:00"
+        ],
+        "schedule_note": "Small-batch on-site roasting & clean vegetarian fare"
+      },
+      "best_window": "8:30 AM – 11:30 AM",
+      "peak_hours": [
+        10,
+        13
+      ],
+      "tags": [
+        "Pour-Over",
+        "Single Origin",
+        "Quiet",
+        "Vegetarian"
+      ],
+      "vibe_summary": "Assagao's purist specialty coffee lab roasting Indian estates on-site—bright courtyard energy with razor-sharp flat whites and cold brews.",
+      "insider_tip": "Try a Chikmagalur experimental pour-over and grab a bag of freshly roasted whole beans to bring home.",
+      "wifi": "Fast",
+      "baseline_crowd": 52,
+      "wait_mins_base": 5,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6038,73.7689",
+        "search": "https://www.google.com/search?q=G-Shot+Coffee+Roastery+Assagao+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "gshotcoffeeroasters",
+        "url": "https://www.instagram.com/gshotcoffeeroasters/",
+        "kind": "official_venue",
+        "hashtag": "GShotCoffee",
+        "hashtag_url": "https://www.instagram.com/explore/tags/gshotcoffee/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "mojigao-assagao",
+      "name": "Mojigao",
+      "category": "cafe",
+      "subcategory": "Eco Garden Cafe",
+      "region": "goa",
+      "area": "Assagao",
+      "lat": 15.6006,
+      "lng": 73.7647,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "08:30",
+          "19:00"
+        ],
+        "schedule_note": "Leafy hidden courtyard with yoga shala next door"
+      },
+      "best_window": "9:00 AM – 3:00 PM",
+      "peak_hours": [
+        11,
+        14
+      ],
+      "tags": [
+        "Digital Nomad",
+        "Forest Canopy",
+        "Vegan Options",
+        "Peaceful"
+      ],
+      "vibe_summary": "Tucked inside a dense Assagao grove, Mojigao feels miles away from party traffic—wooden pavilions, dappled sun, and stellar remote-work calm.",
+      "insider_tip": "Bring light mosquito repellent for shaded garden seating around dusk; power plugs sit along the main timber deck.",
+      "wifi": "Very fast & laptop friendly",
+      "baseline_crowd": 48,
+      "wait_mins_base": 5,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6006,73.7647",
+        "search": "https://www.google.com/search?q=Mojigao+Cafe+Assagao+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "mojigao",
+        "url": "https://www.instagram.com/mojigao/",
+        "kind": "official_venue",
+        "hashtag": "Mojigao",
+        "hashtag_url": "https://www.instagram.com/explore/tags/mojigao/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "villa-blanche-assagao",
+      "name": "Villa Blanche Bistro",
+      "category": "cafe",
+      "subcategory": "Heritage Villa Brunch",
+      "region": "goa",
+      "area": "Assagao",
+      "lat": 15.6019,
+      "lng": 73.7708,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "09:00",
+          "19:00"
+        ],
+        "schedule_note": "Sunlit Portuguese courtyard famous for European brunches"
+      },
+      "best_window": "9:30 AM – 12:30 PM",
+      "peak_hours": [
+        11,
+        14
+      ],
+      "tags": [
+        "Brunch",
+        "Pastries",
+        "Heritage Villa",
+        "European"
+      ],
+      "vibe_summary": "An airy whitewashed heritage home serving hearty German breads, homemade sausages, crisp salads, and photogenic sunlit courtyard vibes.",
+      "insider_tip": "Weekends fill up by 11 AM—come right after morning beach time or reserve a garden nook ahead.",
+      "wifi": "Moderate",
+      "baseline_crowd": 61,
+      "wait_mins_base": 12,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6019,73.7708",
+        "search": "https://www.google.com/search?q=Villa+Blanche+Bistro+Assagao+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "VillaBlancheGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/villablanchegoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "titlie-vagator",
+      "name": "Titlie Culinary Bar",
+      "category": "cafe",
+      "subcategory": "Cafe & Sunset Bar",
+      "region": "goa",
+      "area": "Vagator",
+      "lat": 15.5951,
+      "lng": 73.7393,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "13:00",
+          "01:00"
+        ],
+        "schedule_note": "Daytime cliff bistro morphing into craft cocktail lounge"
+      },
+      "best_window": "5:00 PM – 9:30 PM",
+      "peak_hours": [
+        18,
+        22
+      ],
+      "tags": [
+        "Craft Cocktails",
+        "Cliff View",
+        "Coastal Plates",
+        "Aesthetic"
+      ],
+      "vibe_summary": "Bridging Vagator's cafe energy and cocktail glamour with bold coastal plates, breezy open decks, and glowing sea horizons.",
+      "insider_tip": "Book the outer edge table for sunset; the smoked kokum sour pairs brilliantly with their Goan small plates.",
+      "wifi": "Good",
+      "baseline_crowd": 73,
+      "wait_mins_base": 15,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5951,73.7393",
+        "search": "https://www.google.com/search?q=Titlie+Culinary+Bar+Vagator+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "titliegoa",
+        "url": "https://www.instagram.com/titliegoa/",
+        "kind": "official_venue",
+        "hashtag": "TitlieGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/titliegoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "rice-mill-morjim",
+      "name": "The Rice Mill",
+      "category": "cafe",
+      "subcategory": "Heritage Coffee Bar",
+      "region": "goa",
+      "area": "Morjim",
+      "lat": 15.6311,
+      "lng": 73.7336,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "08:30",
+          "18:00"
+        ],
+        "schedule_note": "Restored heritage rice mill with creative chill vibe"
+      },
+      "best_window": "9:00 AM – 4:00 PM",
+      "peak_hours": [
+        11,
+        15
+      ],
+      "tags": [
+        "Heritage",
+        "Specialty Coffee",
+        "Vegan",
+        "Vinyl"
+      ],
+      "vibe_summary": "Housed inside a historic Morjim rice mill with rustic plaster walls, great vegan baking, specialty espresso, and mellow afternoon vinyl.",
+      "insider_tip": "Super calming escape between Morjim swims and Siolim dinners—minimal crowds on weekdays.",
+      "wifi": "Fast",
+      "baseline_crowd": 44,
+      "wait_mins_base": 3,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6311,73.7336",
+        "search": "https://www.google.com/search?q=The+Rice+Mill+Morjim+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "thericemill",
+        "url": "https://www.instagram.com/thericemill/",
+        "kind": "official_venue",
+        "hashtag": "TheRiceMillMorjim",
+        "hashtag_url": "https://www.instagram.com/explore/tags/thericemillmorjim/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "zest-palolem",
+      "name": "Zest Café",
+      "category": "cafe",
+      "subcategory": "Plant-Based Cafe",
+      "region": "goa",
+      "area": "Palolem",
+      "lat": 15.0113,
+      "lng": 74.0226,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "22:30"
+        ],
+        "schedule_note": "Palolem's go-to wellness & plant-based hangout"
+      },
+      "best_window": "8:30 AM – 11:00 AM",
+      "peak_hours": [
+        9,
+        13
+      ],
+      "tags": [
+        "Plant-Based",
+        "Smoothie Bowls",
+        "Coffee",
+        "South Goa"
+      ],
+      "vibe_summary": "Bright, feel-good South Goa staple famous for generous smoothie bowls, house-made burgers, raw cakes, and friendly post-yoga energy.",
+      "insider_tip": "Walk in straight from the northern curve of Palolem Beach—their cold-pressed juices and iced matcha hit right after a swim.",
+      "wifi": "Good",
+      "baseline_crowd": 58,
+      "wait_mins_base": 8,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0113,74.0226",
+        "search": "https://www.google.com/search?q=Zest+Cafe+Palolem+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ZestCafePalolem",
+        "hashtag_url": "https://www.instagram.com/explore/tags/zestcafepalolem/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "kanvas-palolem",
+      "name": "Kanvas Resto-Bar & Café",
+      "category": "cafe",
+      "subcategory": "Work & All-Day Cafe",
+      "region": "goa",
+      "area": "Palolem",
+      "lat": 15.0087,
+      "lng": 74.0245,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "09:00",
+          "23:00"
+        ],
+        "schedule_note": "Open daily · bright airy coworking-friendly cafe"
+      },
+      "best_window": "10:00 AM – 4:00 PM",
+      "peak_hours": [
+        12,
+        16
+      ],
+      "tags": [
+        "Fast Wi-Fi",
+        "All-Day Breakfast",
+        "Vegan",
+        "Cocktails"
+      ],
+      "vibe_summary": "Breezy, laptop-friendly Palolem hub combining specialty coffee and all-day breakfast with relaxed evening sundowners.",
+      "insider_tip": "One of the steadiest remote-work spots in South Goa with reliable fiber Wi-Fi and plenty of shade.",
+      "wifi": "Very fast",
+      "baseline_crowd": 46,
+      "wait_mins_base": 4,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0087,74.0245",
+        "search": "https://www.google.com/search?q=Kanvas+Palolem+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "KanvasPalolem",
+        "hashtag_url": "https://www.instagram.com/explore/tags/kanvaspalolem/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "palm-forest-palolem",
+      "name": "Palm Forest Café",
+      "category": "cafe",
+      "subcategory": "Beach Garden Cafe",
+      "region": "goa",
+      "area": "Palolem",
+      "lat": 15.0138,
+      "lng": 74.0209,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "07:00",
+          "18:00"
+        ],
+        "schedule_note": "Early riser specialty coffee oasis behind Palolem shore"
+      },
+      "best_window": "7:30 AM – 10:30 AM",
+      "peak_hours": [
+        8,
+        11
+      ],
+      "tags": [
+        "Early Open",
+        "Blue Tokai",
+        "Yoga Crowd",
+        "Cakes"
+      ],
+      "vibe_summary": "A serene New Zealand-inspired palm garden serving crisp Blue Tokai espresso, nourishing bowls, and home-baked cakes steps from the surf.",
+      "insider_tip": "Opens earlier than almost any other specialty cafe in Goa—ideal right after a sunrise kayak or beach walk.",
+      "wifi": "Good",
+      "baseline_crowd": 42,
+      "wait_mins_base": 4,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0138,74.0209",
+        "search": "https://www.google.com/search?q=Palm+Forest+Cafe+Palolem+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "PalmForestPalolem",
+        "hashtag_url": "https://www.instagram.com/explore/tags/palmforestpalolem/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "chapora-fort",
+      "name": "Chapora Fort",
+      "category": "place",
+      "subcategory": "Historic Fort",
+      "region": "goa",
+      "area": "Vagator",
+      "lat": 15.6058,
+      "lng": 73.7381,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "Free",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "09:30",
+          "18:00"
+        ],
+        "schedule_note": "Daily formal site access · sunrise-to-sunset headland views"
+      },
+      "best_window": "4:45 PM – 6:00 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Sunset Panorama",
+        "Iconic",
+        "Cliff Walk",
+        "Photography"
+      ],
+      "vibe_summary": "Rust-red laterite ramparts crowning the Chapora headland with sweeping views across Vagator cliffs, Morjim estuary, and the Arabian Sea.",
+      "insider_tip": "Wear grippy shoes for the short uphill climb and bring water. Mornings at 9:30 AM give crisp blue haze with a fraction of the sunset crowd.",
+      "baseline_crowd": 71,
+      "wait_mins_base": 5,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6058,73.7381",
+        "search": "https://www.google.com/search?q=Chapora+Fort+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ChaporaFort",
+        "hashtag_url": "https://www.instagram.com/explore/tags/chaporafort/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "aguada-fort",
+      "name": "Fort Aguada & Lighthouse",
+      "category": "place",
+      "subcategory": "Historic Fort",
+      "region": "goa",
+      "area": "Sinquerim / Candolim",
+      "lat": 15.492,
+      "lng": 73.765,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "Free",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "09:30",
+          "18:00"
+        ],
+        "schedule_note": "Upper ramparts 9:30–6:00 · Jail Museum 10:00–5:30"
+      },
+      "best_window": "4:15 PM – 5:45 PM",
+      "peak_hours": [
+        15,
+        17
+      ],
+      "tags": [
+        "17th Century",
+        "Lighthouse",
+        "Sea Breeze",
+        "Family Friendly"
+      ],
+      "vibe_summary": "Massive 1612 Portuguese seaside fortress guarding the Mandovi mouth with dramatic bastions, a historic lighthouse, and panoramic sea horizons.",
+      "insider_tip": "Skip the busiest parking lot right at the gate by arriving around 4 PM; stop by the restored coastal Jail Museum below on the way down.",
+      "baseline_crowd": 67,
+      "wait_mins_base": 8,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.4920,73.7650",
+        "search": "https://www.google.com/search?q=Fort+Aguada+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "FortAguada",
+        "hashtag_url": "https://www.instagram.com/explore/tags/fortaguada/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "fontainhas-panaji",
+      "name": "Fontainhas Latin Quarter",
+      "category": "place",
+      "subcategory": "Heritage Walk",
+      "region": "goa",
+      "area": "Panaji",
+      "lat": 15.4989,
+      "lng": 73.8318,
+      "image": "/assets/goa-fontainhas.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open residential quarter · bakeries & galleries open ~8 AM–9 PM"
+      },
+      "best_window": "7:30 AM – 10:00 AM or 4:30 PM",
+      "peak_hours": [
+        16,
+        19
+      ],
+      "tags": [
+        "Portuguese Villas",
+        "Photogenic",
+        "Walking",
+        "Art Galleries"
+      ],
+      "vibe_summary": "Asia's most charming Latin Quarter—winding alleys of cobalt, ochre, and terracotta Indo-Portuguese homes draped in bougainvillea.",
+      "insider_tip": "Remember Fontainhas is a lived-in neighborhood: keep voices low, respect doorstep photos, and pop into Confeitaria 31 de Janeiro for warm bebinca.",
+      "baseline_crowd": 54,
+      "wait_mins_base": 0,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.4989,73.8318",
+        "search": "https://www.google.com/search?q=Fontainhas+Latin+Quarter+Panaji+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "central",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "FontainhasGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/fontainhasgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "basilica-bom-jesus",
+      "name": "Basilica of Bom Jesus",
+      "category": "place",
+      "subcategory": "UNESCO Heritage",
+      "region": "goa",
+      "area": "Old Goa",
+      "lat": 15.5009,
+      "lng": 73.9116,
+      "image": "/assets/goa-fontainhas.jpg",
+      "price_tier": "Free",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "09:00",
+          "18:30"
+        ],
+        "days": {
+          "sun": [
+            "10:30",
+            "18:30"
+          ]
+        },
+        "schedule_note": "Mon–Sat 9 AM–6:30 PM · Sun 10:30 AM–6:30 PM (quiet during Mass)"
+      },
+      "best_window": "9:15 AM – 11:30 AM",
+      "peak_hours": [
+        11,
+        16
+      ],
+      "tags": [
+        "UNESCO",
+        "Baroque",
+        "History",
+        "Old Goa"
+      ],
+      "vibe_summary": "Monumental 400-year-old laterite Baroque basilica housing the relics of St. Francis Xavier, surrounded by manicured tropical lawns and Sé Cathedral.",
+      "insider_tip": "Dress modestly (shoulders & knees covered). Combine with Sé Cathedral right across the lawn and a quiet detour to St. Augustine Tower ruins.",
+      "baseline_crowd": 60,
+      "wait_mins_base": 10,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5009,73.9116",
+        "search": "https://www.google.com/search?q=Basilica+of+Bom+Jesus+Old+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "central",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "BasilicaOfBomJesus",
+        "hashtag_url": "https://www.instagram.com/explore/tags/basilicaofbomjesus/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "divar-island",
+      "name": "Divar Island Ferry & Heritage Trail",
+      "category": "place",
+      "subcategory": "Island Escape",
+      "region": "goa",
+      "area": "Mandovi River",
+      "lat": 15.515,
+      "lng": 73.9046,
+      "image": "/assets/goa-fontainhas.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "06:00",
+          "22:00"
+        ],
+        "schedule_note": "Free passenger ferries run frequently from Old Goa & Ribandar"
+      },
+      "best_window": "7:00 AM – 10:30 AM or 4:00 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Slow Travel",
+        "Ferry Ride",
+        "Susegad",
+        "Cycling"
+      ],
+      "vibe_summary": "A tranquil river island untouched by party traffic—emerald paddy fields, sleepy Portuguese chapels, mangrove bends, and pure old-Goa susegad.",
+      "insider_tip": "Load your scooter right onto the free government ferry at Old Goa wharf; climb up to Our Lady of Piety church for dreamy river views.",
+      "baseline_crowd": 28,
+      "wait_mins_base": 5,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5150,73.9046",
+        "search": "https://www.google.com/search?q=Divar+Island+Goa+ferry"
+      },
+      "state": "Goa",
+      "goa_subregion": "central",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "DivarIsland",
+        "hashtag_url": "https://www.instagram.com/explore/tags/divarisland/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "dudhsagar-falls",
+      "name": "Dudhsagar Falls",
+      "category": "place",
+      "subcategory": "Waterfall & Reserve",
+      "region": "goa",
+      "area": "Mollem / Western Ghats",
+      "lat": 15.315,
+      "lng": 74.326,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "07:00",
+          "16:30"
+        ],
+        "schedule_note": "Sanctuary jeep safaris operate Oct–Jun · arrive early for permits"
+      },
+      "best_window": "7:00 AM – 10:30 AM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "Nature",
+        "Day Trip",
+        "Jeep Safari",
+        "Western Ghats"
+      ],
+      "vibe_summary": "India's towering four-tiered 'Sea of Milk' cascade framed by lush Western Ghats jungle and the dramatic Konkan rail viaduct.",
+      "insider_tip": "Leave Panaji/North Goa before 6:30 AM to beat the Kulem jeep queue; bring dry clothes, modest swimwear, and cash for sanctuary permits.",
+      "baseline_crowd": 63,
+      "wait_mins_base": 25,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.3150,74.3260",
+        "search": "https://www.google.com/search?q=Dudhsagar+Falls+Goa+jeep+safari"
+      },
+      "state": "Goa",
+      "goa_subregion": "central",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "DudhsagarFalls",
+        "hashtag_url": "https://www.instagram.com/explore/tags/dudhsagarfalls/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "arambol-sweet-lake",
+      "name": "Arambol Cliff & Sweet Water Lake",
+      "category": "place",
+      "subcategory": "Beach & Lagoon",
+      "region": "goa",
+      "area": "Arambol",
+      "lat": 15.6948,
+      "lng": 73.7007,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "Free",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "06:00",
+          "20:00"
+        ],
+        "schedule_note": "Cliff path best lit before sunset · drum circle builds ~5 PM"
+      },
+      "best_window": "4:30 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Drum Circle",
+        "Boho",
+        "Sweet Lagoon",
+        "Sunset"
+      ],
+      "vibe_summary": "Follow the lantern-lit rocky headland past Arambol Beach to a calm freshwater lagoon tucked beneath lush jungle hills.",
+      "insider_tip": "Stay on the main Arambol shore right at sunset for the iconic acoustic drum circle, fire spinners, and flea-style twilight bazaar.",
+      "baseline_crowd": 56,
+      "wait_mins_base": 0,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.6948,73.7007",
+        "search": "https://www.google.com/search?q=Arambol+Sweet+Water+Lake+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ArambolBeach",
+        "hashtag_url": "https://www.instagram.com/explore/tags/arambolbeach/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "palolem-beach",
+      "name": "Palolem Beach",
+      "category": "place",
+      "subcategory": "Crescent Beach",
+      "region": "goa",
+      "area": "Canacona",
+      "lat": 15.0128,
+      "lng": 74.022,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "Free",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open all day · shacks & kayaks active ~7 AM–10:30 PM"
+      },
+      "best_window": "7:00 AM – 10:00 AM or 5:00 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Calm Swim",
+        "Kayaking",
+        "Sunset",
+        "Silent Noise"
+      ],
+      "vibe_summary": "South Goa's postcard crescent bay—gentle glassy December waves, pastel wooden huts, swaying palms, and serene coastal beauty.",
+      "insider_tip": "Rent a sea kayak around the southern headland to Monkey Island right after sunrise when the water is glass-flat.",
+      "baseline_crowd": 52,
+      "wait_mins_base": 0,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0128,74.0220",
+        "search": "https://www.google.com/search?q=Palolem+Beach+South+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "PalolemBeach",
+        "hashtag_url": "https://www.instagram.com/explore/tags/palolembeach/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "cola-beach-lagoon",
+      "name": "Cola Beach & Emerald Lagoon",
+      "category": "place",
+      "subcategory": "Secret Cove",
+      "region": "goa",
+      "area": "Canacona",
+      "lat": 15.0513,
+      "lng": 73.9675,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "07:00",
+          "18:30"
+        ],
+        "schedule_note": "Best visited in full daylight due to rugged dirt approach track"
+      },
+      "best_window": "10:00 AM – 4:00 PM",
+      "peak_hours": [
+        13,
+        16
+      ],
+      "tags": [
+        "Hidden Gem",
+        "Lagoon",
+        "Kayak",
+        "Low Crowd"
+      ],
+      "vibe_summary": "A secluded golden cove where a calm freshwater emerald lagoon meets the crashing Arabian Sea across a narrow ribbon of sand.",
+      "insider_tip": "The final dirt road is bumpy—ride slowly or take a local cab from Agonda. Skip leaving after full dark.",
+      "baseline_crowd": 31,
+      "wait_mins_base": 0,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0513,73.9675",
+        "search": "https://www.google.com/search?q=Cola+Beach+Lagoon+South+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ColaBeachGoa",
+        "hashtag_url": "https://www.instagram.com/explore/tags/colabeachgoa/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "cabo-de-rama",
+      "name": "Cabo de Rama Fort & Cliff",
+      "category": "place",
+      "subcategory": "Clifftop Fort",
+      "region": "goa",
+      "area": "Canacona",
+      "lat": 15.092,
+      "lng": 73.912,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "09:00",
+          "17:30"
+        ],
+        "schedule_note": "Daily fort entry · dramatic cliffside sunset ridge"
+      },
+      "best_window": "3:30 PM – 5:30 PM",
+      "peak_hours": [
+        16,
+        17
+      ],
+      "tags": [
+        "Clifftop",
+        "Epic View",
+        "South Goa",
+        "Quiet"
+      ],
+      "vibe_summary": "Ancient cliffside citadel jutting high above wild turquoise coves with sweeping empty vistas that rival anywhere on India's west coast.",
+      "insider_tip": "Combine Cabo de Rama with Cola Beach on the same coastal afternoon loop, pausing at The Cape Goa ridge for sunset views.",
+      "baseline_crowd": 36,
+      "wait_mins_base": 0,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.0920,73.9120",
+        "search": "https://www.google.com/search?q=Cabo+de+Rama+Fort+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "south",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "CaboDeRama",
+        "hashtag_url": "https://www.instagram.com/explore/tags/caboderama/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "arpora-saturday-market",
+      "name": "Arpora Saturday Night Market",
+      "category": "place",
+      "subcategory": "Night Bazaar",
+      "region": "goa",
+      "area": "Arpora",
+      "lat": 15.5681,
+      "lng": 73.7603,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "18:00",
+          "01:00"
+        ],
+        "only_days": [
+          "sat"
+        ],
+        "schedule_note": "Seasonal Nov–Apr · Every Saturday 6 PM–1 AM"
+      },
+      "best_window": "Sat 7:30 PM – 10:30 PM",
+      "peak_hours": [
+        20,
+        23
+      ],
+      "tags": [
+        "Saturday Only",
+        "Live Music",
+        "Global Street Food",
+        "Indie Shopping"
+      ],
+      "vibe_summary": "Goa's legendary twilight bazaar mixing independent fashion labels, spice traders, global street-food stalls, and live indie bands.",
+      "insider_tip": "Arrive by 7:15 PM to snag parking and beat the heavy Baga–Arpora road crawl.",
+      "baseline_crowd": 84,
+      "wait_mins_base": 15,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5681,73.7603",
+        "search": "https://www.google.com/search?q=Arpora+Saturday+Night+Market+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "ArporaNightMarket",
+        "hashtag_url": "https://www.instagram.com/explore/tags/arporanightmarket/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "anjuna-wednesday-flea",
+      "name": "Anjuna Wednesday Flea Market",
+      "category": "place",
+      "subcategory": "Weekly Flea Market",
+      "region": "goa",
+      "area": "Anjuna",
+      "lat": 15.5754,
+      "lng": 73.7426,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$",
+      "rating": 4.3,
+      "hours": {
+        "default": [
+          "09:00",
+          "18:00"
+        ],
+        "only_days": [
+          "wed"
+        ],
+        "schedule_note": "Seasonal Nov–Apr · Every Wednesday 9 AM–Sunset"
+      },
+      "best_window": "Wed 9:30 AM – 12:00 PM or 4 PM",
+      "peak_hours": [
+        11,
+        16
+      ],
+      "tags": [
+        "Wednesday Only",
+        "Boho",
+        "Bargains",
+        "Beachside"
+      ],
+      "vibe_summary": "Running since the hippie era beside Anjuna's shore—rows of handcrafted jewelry, beachwear, tapestries, and chai under palm shade.",
+      "insider_tip": "Carry small cash bills and bargain kindly. Go early in the morning or post-4 PM to sidestep midday sun.",
+      "baseline_crowd": 70,
+      "wait_mins_base": 5,
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.5754,73.7426",
+        "search": "https://www.google.com/search?q=Anjuna+Wednesday+Flea+Market+Goa"
+      },
+      "state": "Goa",
+      "goa_subregion": "north",
+      "instagram": {
+        "handle": "goatourism",
+        "url": "https://www.instagram.com/goatourism/",
+        "kind": "official_board",
+        "hashtag": "AnjunaFleaMarket",
+        "hashtag_url": "https://www.instagram.com/explore/tags/anjunafleamarket/",
+        "board_handle": "goatourism",
+        "board_url": "https://www.instagram.com/goatourism/"
+      }
+    },
+    {
+      "id": "taj-mahal-agra",
+      "name": "Taj Mahal",
+      "category": "place",
+      "subcategory": "UNESCO Wonder",
+      "state": "Uttar Pradesh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Agra",
+      "lat": 27.1751,
+      "lng": 78.0421,
+      "image": "/assets/india-taj.jpg",
+      "price_tier": "$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open sunrise to sunset · Closed Fridays"
+      },
+      "best_window": "6:00 AM – 8:30 AM",
+      "peak_hours": [
+        8,
+        16
+      ],
+      "tags": [
+        "UNESCO",
+        "Sunrise",
+        "Iconic",
+        "Architecture"
+      ],
+      "vibe_summary": "Marble symphony glowing pink at dawn along the Yamuna—India's most celebrated architectural masterpiece.",
+      "insider_tip": "Enter via the East Gate at 5:45 AM for shortest lines; book the official ASI ticket online beforehand. Closed on Fridays.",
+      "baseline_crowd": 79,
+      "wait_mins_base": 20,
+      "instagram": {
+        "handle": "uttarpradeshtourism",
+        "url": "https://www.instagram.com/uttarpradeshtourism/",
+        "kind": "official_board",
+        "hashtag": "TajMahal",
+        "hashtag_url": "https://www.instagram.com/explore/tags/tajmahal/",
+        "board_handle": "uttarpradeshtourism",
+        "board_url": "https://www.instagram.com/uttarpradeshtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=27.1751,78.0421",
+        "search": "https://www.google.com/search?q=Taj%20Mahal%20Uttar%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "varanasi-ghats",
+      "name": "Dashashwamedh Ghat & Ganga Aarti",
+      "category": "place",
+      "subcategory": "Spiritual Heritage",
+      "state": "Uttar Pradesh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Varanasi",
+      "lat": 25.3069,
+      "lng": 83.0104,
+      "image": "/assets/india-varanasi.jpg",
+      "price_tier": "Free",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open 24h · Evening Ganga Aarti ~6:00 PM IST in winter"
+      },
+      "best_window": "5:30 PM – 7:15 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Ganga Aarti",
+        "Heritage",
+        "Photography",
+        "Evening"
+      ],
+      "vibe_summary": "Centuries-old sandstone steps humming with temple bells, glowing brass lamps, and shimmering marigold diyas over the Ganges.",
+      "insider_tip": "Take a wooden rowboat from Assi Ghat around 5:00 PM to view the twilight Aarti from the water without the terrace crush.",
+      "baseline_crowd": 82,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "uttarpradeshtourism",
+        "url": "https://www.instagram.com/uttarpradeshtourism/",
+        "kind": "official_board",
+        "hashtag": "VaranasiGhats",
+        "hashtag_url": "https://www.instagram.com/explore/tags/varanasighats/",
+        "board_handle": "uttarpradeshtourism",
+        "board_url": "https://www.instagram.com/uttarpradeshtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=25.3069,83.0104",
+        "search": "https://www.google.com/search?q=Dashashwamedh%20Ghat%20%26%20Ganga%20Aarti%20Uttar%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "jaipur-amber-hawa",
+      "name": "Amber Fort & Hawa Mahal",
+      "category": "place",
+      "subcategory": "Royal Palaces",
+      "state": "Rajasthan",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Jaipur",
+      "lat": 26.9855,
+      "lng": 75.8513,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "08:00",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Light & sound show after sunset"
+      },
+      "best_window": "8:30 AM – 11:00 AM",
+      "peak_hours": [
+        10,
+        15
+      ],
+      "tags": [
+        "Royal Fort",
+        "Pink City",
+        "Sunset",
+        "Architecture"
+      ],
+      "vibe_summary": "Honey-gold hilltop Rajput fortress overlooking Maota Lake paired with Jaipur's iconic breezy honeycomb palace.",
+      "insider_tip": "Explore Amber early, then grab rooftop rose chai across from Hawa Mahal right at golden hour.",
+      "baseline_crowd": 72,
+      "wait_mins_base": 15,
+      "instagram": {
+        "handle": "rajasthan_tourism",
+        "url": "https://www.instagram.com/rajasthan_tourism/",
+        "kind": "official_board",
+        "hashtag": "JaipurRajasthan",
+        "hashtag_url": "https://www.instagram.com/explore/tags/jaipurrajasthan/",
+        "board_handle": "rajasthan_tourism",
+        "board_url": "https://www.instagram.com/rajasthan_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=26.9855,75.8513",
+        "search": "https://www.google.com/search?q=Amber%20Fort%20%26%20Hawa%20Mahal%20Rajasthan%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "tapri-jaipur",
+      "name": "Tapri – The Tea House",
+      "category": "cafe",
+      "subcategory": "Heritage Tea Cafe",
+      "state": "Rajasthan",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Jaipur",
+      "lat": 26.9056,
+      "lng": 75.798,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "07:30",
+          "22:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Rooftop overlooking Central Park"
+      },
+      "best_window": "4:30 PM – 7:00 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Chai",
+        "Rooftop",
+        "Jaipur Classic",
+        "Sunset"
+      ],
+      "vibe_summary": "Jaipur's beloved contemporary tea house famous for cutting chai, tadka maggi, and warm breezy views over Central Park.",
+      "insider_tip": "Expect a short waitlist on winter weekends; the terrace seating around sunset is worth it.",
+      "baseline_crowd": 74,
+      "wait_mins_base": 15,
+      "instagram": {
+        "handle": "tapri_theteahouse",
+        "url": "https://www.instagram.com/tapri_theteahouse/",
+        "kind": "official_venue",
+        "hashtag": "TapriCentral",
+        "hashtag_url": "https://www.instagram.com/explore/tags/tapricentral/",
+        "board_handle": "rajasthan_tourism",
+        "board_url": "https://www.instagram.com/rajasthan_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=26.9056,75.798",
+        "search": "https://www.google.com/search?q=Tapri%20%E2%80%93%20The%20Tea%20House%20Rajasthan%20travel%20live%20info"
+      },
+      "wifi": "Moderate"
+    },
+    {
+      "id": "udaipur-pichola",
+      "name": "Lake Pichola & City Palace",
+      "category": "place",
+      "subcategory": "Lake City",
+      "state": "Rajasthan",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Udaipur",
+      "lat": 24.5764,
+      "lng": 73.6835,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "09:30",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Palace 9:30 AM–5:30 PM · Sunset boats till 6:30 PM"
+      },
+      "best_window": "4:00 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        19
+      ],
+      "tags": [
+        "Sunset",
+        "Lakeside",
+        "Palace",
+        "Romantic"
+      ],
+      "vibe_summary": "White marble palaces shimmering across calm Aravalli-framed waters—arguably India's most atmospheric sunset boat ride.",
+      "insider_tip": "Board the late-afternoon boat from Rameshwar Ghat, then walk Ambrai Ghat as palace lights switch on.",
+      "baseline_crowd": 66,
+      "wait_mins_base": 12,
+      "instagram": {
+        "handle": "rajasthan_tourism",
+        "url": "https://www.instagram.com/rajasthan_tourism/",
+        "kind": "official_board",
+        "hashtag": "Udaipur",
+        "hashtag_url": "https://www.instagram.com/explore/tags/udaipur/",
+        "board_handle": "rajasthan_tourism",
+        "board_url": "https://www.instagram.com/rajasthan_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=24.5764,73.6835",
+        "search": "https://www.google.com/search?q=Lake%20Pichola%20%26%20City%20Palace%20Rajasthan%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "jaisalmer-dunes",
+      "name": "Jaisalmer Fort & Sam Sand Dunes",
+      "category": "place",
+      "subcategory": "Thar Desert",
+      "state": "Rajasthan",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Jaisalmer",
+      "lat": 26.9124,
+      "lng": 70.9127,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Living golden fort open 24h · Peak winter desert season"
+      },
+      "best_window": "4:00 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        20
+      ],
+      "tags": [
+        "Desert",
+        "Stargazing",
+        "Golden Fort",
+        "Winter Peak"
+      ],
+      "vibe_summary": "A living honey-sandstone citadel rising out of the Thar Desert paired with amber dunes and starry winter nights.",
+      "insider_tip": "Late December nights dip near 7°C in the dunes—pack layers and seek quieter dunes around Khuri over crowded main camps.",
+      "baseline_crowd": 58,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "rajasthan_tourism",
+        "url": "https://www.instagram.com/rajasthan_tourism/",
+        "kind": "official_board",
+        "hashtag": "Jaisalmer",
+        "hashtag_url": "https://www.instagram.com/explore/tags/jaisalmer/",
+        "board_handle": "rajasthan_tourism",
+        "board_url": "https://www.instagram.com/rajasthan_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=26.9124,70.9127",
+        "search": "https://www.google.com/search?q=Jaisalmer%20Fort%20%26%20Sam%20Sand%20Dunes%20Rajasthan%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "pangong-ladakh",
+      "name": "Pangong Tso & Nubra Valley",
+      "category": "place",
+      "subcategory": "High-Altitude Lake",
+      "state": "Ladakh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Leh",
+      "lat": 33.7595,
+      "lng": 78.6674,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "07:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Permits required · Dec–Feb frozen lake expedition season"
+      },
+      "best_window": "9:00 AM – 3:00 PM",
+      "peak_hours": [
+        11,
+        14
+      ],
+      "tags": [
+        "Himalayas",
+        "High Altitude",
+        "Photography",
+        "Adventure"
+      ],
+      "vibe_summary": "Electric cobalt glacial lake perched at 4,225m surrounded by bare sunlit Himalayan giants and fluttering prayer flags.",
+      "insider_tip": "Acclimatize 48h in Leh first. In December temperatures drop sharply below freezing—carry heavy thermals & offline maps.",
+      "baseline_crowd": 24,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "lehladakhtourism",
+        "url": "https://www.instagram.com/lehladakhtourism/",
+        "kind": "official_board",
+        "hashtag": "PangongLake",
+        "hashtag_url": "https://www.instagram.com/explore/tags/pangonglake/",
+        "board_handle": "lehladakhtourism",
+        "board_url": "https://www.instagram.com/lehladakhtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=33.7595,78.6674",
+        "search": "https://www.google.com/search?q=Pangong%20Tso%20%26%20Nubra%20Valley%20Ladakh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "dal-lake-srinagar",
+      "name": "Dal Lake & Gulmarg Gondola",
+      "category": "place",
+      "subcategory": "Valley & Alpine",
+      "state": "Jammu & Kashmir",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Srinagar / Gulmarg",
+      "lat": 34.1136,
+      "lng": 74.8726,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:30",
+          "19:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Shikaras active dawn–dusk · Gulmarg snow skiing open in winter"
+      },
+      "best_window": "7:00 AM – 10:00 AM",
+      "peak_hours": [
+        10,
+        16
+      ],
+      "tags": [
+        "Shikara",
+        "Snow",
+        "Houseboats",
+        "Winter Peak"
+      ],
+      "vibe_summary": "Misty lotus-lined Dal Lake shikaras paired with world-class Himalayan powder runs up the Gulmarg Gondola.",
+      "insider_tip": "Book Gulmarg Gondola Phase 1 & 2 tickets weeks ahead for late-December snow week.",
+      "baseline_crowd": 63,
+      "wait_mins_base": 15,
+      "instagram": {
+        "handle": "jktourismofficial",
+        "url": "https://www.instagram.com/jktourismofficial/",
+        "kind": "official_board",
+        "hashtag": "DalLakeKashmir",
+        "hashtag_url": "https://www.instagram.com/explore/tags/dallakekashmir/",
+        "board_handle": "jktourismofficial",
+        "board_url": "https://www.instagram.com/jktourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=34.1136,74.8726",
+        "search": "https://www.google.com/search?q=Dal%20Lake%20%26%20Gulmarg%20Gondola%20Jammu%20%26%20Kashmir%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "manali-solang",
+      "name": "Manali Old Town & Solang Valley",
+      "category": "place",
+      "subcategory": "Alpine Escape",
+      "state": "Himachal Pradesh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Manali",
+      "lat": 32.2432,
+      "lng": 77.1892,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "18:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Active all day · Winter snowfall peaks late Dec–Jan"
+      },
+      "best_window": "10:00 AM – 4:00 PM",
+      "peak_hours": [
+        11,
+        16
+      ],
+      "tags": [
+        "Mountains",
+        "Snow",
+        "Cafes",
+        "Backpacker"
+      ],
+      "vibe_summary": "Cedar-scented mountain lanes, wooden temples, crackling cafe stoves, and snow-draped peaks framing the Beas Valley.",
+      "insider_tip": "Check Rohtang/Atal Tunnel road advisories in the morning after fresh snowfall.",
+      "baseline_crowd": 74,
+      "wait_mins_base": 15,
+      "instagram": {
+        "handle": "himachaltourism",
+        "url": "https://www.instagram.com/himachaltourism/",
+        "kind": "official_board",
+        "hashtag": "OldManali",
+        "hashtag_url": "https://www.instagram.com/explore/tags/oldmanali/",
+        "board_handle": "himachaltourism",
+        "board_url": "https://www.instagram.com/himachaltourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=32.2432,77.1892",
+        "search": "https://www.google.com/search?q=Manali%20Old%20Town%20%26%20Solang%20Valley%20Himachal%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "johnsons-manali",
+      "name": "Johnson’s Cafe",
+      "category": "cafe",
+      "subcategory": "Alpine Lodge Cafe",
+      "state": "Himachal Pradesh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Manali",
+      "lat": 32.2498,
+      "lng": 77.1858,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "09:00",
+          "23:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Warm orchard dining & live evenings"
+      },
+      "best_window": "6:00 PM – 9:30 PM",
+      "peak_hours": [
+        19,
+        22
+      ],
+      "tags": [
+        "Fresh Trout",
+        "Mountain View",
+        "Live Music",
+        "Cozy"
+      ],
+      "vibe_summary": "A Manali classic famed for pan-seared Himalayan trout, crackling bonfires, and warm Old Manali hospitality.",
+      "insider_tip": "Call ahead for fireplace seating on chilly December nights.",
+      "baseline_crowd": 68,
+      "wait_mins_base": 15,
+      "instagram": {
+        "handle": "johnsonscafemanali",
+        "url": "https://www.instagram.com/johnsonscafemanali/",
+        "kind": "official_venue",
+        "hashtag": "JohnsonsCafeManali",
+        "hashtag_url": "https://www.instagram.com/explore/tags/johnsonscafemanali/",
+        "board_handle": "himachaltourism",
+        "board_url": "https://www.instagram.com/himachaltourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=32.2498,77.1858",
+        "search": "https://www.google.com/search?q=Johnson%E2%80%99s%20Cafe%20Himachal%20Pradesh%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "kasol-parvati",
+      "name": "Kasol & Tosh (Parvati Valley)",
+      "category": "place",
+      "subcategory": "Mountain Village",
+      "state": "Himachal Pradesh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Kullu",
+      "lat": 32.01,
+      "lng": 77.315,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open 24h · Cozy riverside bakeries open ~8 AM–10 PM"
+      },
+      "best_window": "9:00 AM – 4:30 PM",
+      "peak_hours": [
+        12,
+        16
+      ],
+      "tags": [
+        "Himalayas",
+        "Trekking",
+        "Boho",
+        "River"
+      ],
+      "vibe_summary": "Pine-lined turquoise river valley known for Israeli bakeries, Kheerganga treks, and laid-back Himalayan chill.",
+      "insider_tip": "Tosh sits higher up with dramatic snow views—wear sturdy waterproof boots on icy morning trails.",
+      "baseline_crowd": 52,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "himachaltourism",
+        "url": "https://www.instagram.com/himachaltourism/",
+        "kind": "official_board",
+        "hashtag": "ParvatiValley",
+        "hashtag_url": "https://www.instagram.com/explore/tags/parvativalley/",
+        "board_handle": "himachaltourism",
+        "board_url": "https://www.instagram.com/himachaltourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=32.01,77.315",
+        "search": "https://www.google.com/search?q=Kasol%20%26%20Tosh%20%28Parvati%20Valley%29%20Himachal%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "rishikesh-triveni",
+      "name": "Rishikesh & Laxman Jhula",
+      "category": "place",
+      "subcategory": "Yoga & River",
+      "state": "Uttarakhand",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Rishikesh",
+      "lat": 30.1258,
+      "lng": 78.3292,
+      "image": "/assets/india-varanasi.jpg",
+      "price_tier": "Free",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Evening Triveni Ghat Aarti ~5:45 PM · Cafes open till 10:30 PM"
+      },
+      "best_window": "4:30 PM – 7:00 PM",
+      "peak_hours": [
+        17,
+        19
+      ],
+      "tags": [
+        "Yoga",
+        "Ganga Aarti",
+        "Rafting",
+        "Cafes"
+      ],
+      "vibe_summary": "Emerald Himalayan Ganges rushing past suspension bridges, rooftop yoga shalas, and soulful sunset river aartis.",
+      "insider_tip": "Stay in Tapovan for breezy river-view cafes and quick access to morning rafting launches.",
+      "baseline_crowd": 64,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "uttarakhand_tourismofficial",
+        "url": "https://www.instagram.com/uttarakhand_tourismofficial/",
+        "kind": "official_board",
+        "hashtag": "Rishikesh",
+        "hashtag_url": "https://www.instagram.com/explore/tags/rishikesh/",
+        "board_handle": "uttarakhand_tourismofficial",
+        "board_url": "https://www.instagram.com/uttarakhand_tourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=30.1258,78.3292",
+        "search": "https://www.google.com/search?q=Rishikesh%20%26%20Laxman%20Jhula%20Uttarakhand%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "nainital-lake",
+      "name": "Nainital Lake & Mall Road",
+      "category": "place",
+      "subcategory": "Hill Station",
+      "state": "Uttarakhand",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Nainital",
+      "lat": 29.3803,
+      "lng": 79.4636,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "06:00",
+          "21:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Boats 7 AM–6 PM · Winter mist & views"
+      },
+      "best_window": "3:30 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        19
+      ],
+      "tags": [
+        "Lake",
+        "Hill Station",
+        "Ropeway",
+        "Family"
+      ],
+      "vibe_summary": "Pear-shaped emerald mountain lake cradled in oak-covered Kumaon hills with a lively lakeside promenade.",
+      "insider_tip": "Ride the Snow View cable car on crisp early winter mornings for unobstructed Nanda Devi peaks.",
+      "baseline_crowd": 55,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "uttarakhand_tourismofficial",
+        "url": "https://www.instagram.com/uttarakhand_tourismofficial/",
+        "kind": "official_board",
+        "hashtag": "Nainital",
+        "hashtag_url": "https://www.instagram.com/explore/tags/nainital/",
+        "board_handle": "uttarakhand_tourismofficial",
+        "board_url": "https://www.instagram.com/uttarakhand_tourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=29.3803,79.4636",
+        "search": "https://www.google.com/search?q=Nainital%20Lake%20%26%20Mall%20Road%20Uttarakhand%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "golden-temple-amritsar",
+      "name": "Golden Temple (Sri Harmandir Sahib)",
+      "category": "place",
+      "subcategory": "Sacred Heritage",
+      "state": "Punjab",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Amritsar",
+      "lat": 31.62,
+      "lng": 74.8765,
+      "image": "/assets/india-taj.jpg",
+      "price_tier": "Free",
+      "rating": 5.0,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open 24h · Serene Palki Sahib ceremony night & dawn"
+      },
+      "best_window": "4:30 AM – 6:30 AM or 8 PM",
+      "peak_hours": [
+        18,
+        22
+      ],
+      "tags": [
+        "Iconic",
+        "24 Hours",
+        "Spiritual",
+        "Langar"
+      ],
+      "vibe_summary": "Luminous gilded sanctum floating atop the Amrit Sarovar—one of the most peaceful, welcoming places on earth.",
+      "insider_tip": "Cover your head and walk barefoot cleanly on the marble parikrama; experience the community langar kitchen.",
+      "baseline_crowd": 76,
+      "wait_mins_base": 12,
+      "instagram": {
+        "handle": "punjabtourism_",
+        "url": "https://www.instagram.com/punjabtourism_/",
+        "kind": "official_board",
+        "hashtag": "GoldenTempleAmritsar",
+        "hashtag_url": "https://www.instagram.com/explore/tags/goldentempleamritsar/",
+        "board_handle": "punjabtourism_",
+        "board_url": "https://www.instagram.com/punjabtourism_/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=31.62,74.8765",
+        "search": "https://www.google.com/search?q=Golden%20Temple%20%28Sri%20Harmandir%20Sahib%29%20Punjab%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "delhi-humayun",
+      "name": "Humayun’s Tomb & India Gate",
+      "category": "place",
+      "subcategory": "Capital Heritage",
+      "state": "Delhi",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "New Delhi",
+      "lat": 28.5933,
+      "lng": 77.2507,
+      "image": "/assets/india-taj.jpg",
+      "price_tier": "$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Tomb sunrise–sunset · Kartavya Path open late evening"
+      },
+      "best_window": "7:30 AM – 10:00 AM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "UNESCO",
+        "Mughal Gardens",
+        "Photography",
+        "City"
+      ],
+      "vibe_summary": "Red sandstone and marble garden-tomb that inspired the Taj Mahal, flanked by Sunder Nursery's restored lakes.",
+      "insider_tip": "Walk straight next door into Sunder Nursery right afterward for coffee and sunlit heritage lawns.",
+      "baseline_crowd": 59,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "delhitourism.official",
+        "url": "https://www.instagram.com/delhitourism.official/",
+        "kind": "official_board",
+        "hashtag": "HumayunsTomb",
+        "hashtag_url": "https://www.instagram.com/explore/tags/humayunstomb/",
+        "board_handle": "delhitourism.official",
+        "board_url": "https://www.instagram.com/delhitourism.official/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=28.5933,77.2507",
+        "search": "https://www.google.com/search?q=Humayun%E2%80%99s%20Tomb%20%26%20India%20Gate%20Delhi%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "hauz-khas-social",
+      "name": "Hauz Khas Social",
+      "category": "party",
+      "subcategory": "Lakeside Pub & Club",
+      "state": "Delhi",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Hauz Khas Village",
+      "lat": 28.5535,
+      "lng": 77.1945,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "12:00",
+          "01:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Day coworking loft turning into packed DJ floor past 9 PM"
+      },
+      "best_window": "9:30 PM – 12:30 AM",
+      "peak_hours": [
+        21,
+        0
+      ],
+      "tags": [
+        "Nightlife",
+        "Cocktails",
+        "Live DJ",
+        "Lake View"
+      ],
+      "vibe_summary": "Delhi's cult creative hub pairing ruined medieval fort views and Hauz Khas Lake with electric late-night DJ nights.",
+      "insider_tip": "Go pre-8 PM for rooftop lake views and craft cocktails before the weekend queue peaks.",
+      "baseline_crowd": 78,
+      "wait_mins_base": 18,
+      "instagram": {
+        "handle": "socialoffline",
+        "url": "https://www.instagram.com/socialoffline/",
+        "kind": "official_venue",
+        "hashtag": "SocialOffline",
+        "hashtag_url": "https://www.instagram.com/explore/tags/socialoffline/",
+        "board_handle": "delhitourism.official",
+        "board_url": "https://www.instagram.com/delhitourism.official/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=28.5535,77.1945",
+        "search": "https://www.google.com/search?q=Hauz%20Khas%20Social%20Delhi%20travel%20live%20info"
+      },
+      "dress_code": "Smart casual"
+    },
+    {
+      "id": "chandigarh-rock-garden",
+      "name": "Rock Garden & Sukhna Lake",
+      "category": "place",
+      "subcategory": "Art & Urban Lake",
+      "state": "Chandigarh",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Chandigarh",
+      "lat": 30.7525,
+      "lng": 76.8101,
+      "image": "/assets/goa-fontainhas.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "09:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Rock Garden 9 AM–6 PM · Sukhna promenade dawn–late"
+      },
+      "best_window": "4:00 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Architecture",
+        "Art",
+        "Quiet",
+        "Sunset"
+      ],
+      "vibe_summary": "Nek Chand's astonishing 40-acre recycled sculpture labyrinth paired with tranquil sunset walks around Sukhna Lake.",
+      "insider_tip": "Start at the Rock Garden around 3:30 PM, then stroll two minutes down to Sukhna for golden winter reflections.",
+      "baseline_crowd": 51,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "chandigarhtourism",
+        "url": "https://www.instagram.com/chandigarhtourism/",
+        "kind": "official_board",
+        "hashtag": "Chandigarh",
+        "hashtag_url": "https://www.instagram.com/explore/tags/chandigarh/",
+        "board_handle": "chandigarhtourism",
+        "board_url": "https://www.instagram.com/chandigarhtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=30.7525,76.8101",
+        "search": "https://www.google.com/search?q=Rock%20Garden%20%26%20Sukhna%20Lake%20Chandigarh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "haryana-kurukshetra",
+      "name": "Brahma Sarovar & CyberHub",
+      "category": "place",
+      "subcategory": "Heritage & Nightlife Hub",
+      "state": "Haryana",
+      "region": "north",
+      "goa_subregion": null,
+      "area": "Kurukshetra / Gurugram",
+      "lat": 29.9695,
+      "lng": 76.8783,
+      "image": "/assets/india-varanasi.jpg",
+      "price_tier": "Free",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "05:00",
+          "21:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Sacred reservoir open all day · Evening illumination"
+      },
+      "best_window": "5:30 PM – 7:30 PM",
+      "peak_hours": [
+        17,
+        19
+      ],
+      "tags": [
+        "Sacred Water",
+        "Sunset",
+        "History",
+        "Quiet"
+      ],
+      "vibe_summary": "Monumental mirror-calm bathing tank steeped in Mahabharata heritage, illuminated nightly with glowing lamp reflections.",
+      "insider_tip": "Pair a Haryana cultural swing with Gurugram's DLF CyberHub if chasing modern rooftop dining and breweries.",
+      "baseline_crowd": 44,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "haryanatourism.official",
+        "url": "https://www.instagram.com/haryanatourism.official/",
+        "kind": "official_board",
+        "hashtag": "BrahmaSarovar",
+        "hashtag_url": "https://www.instagram.com/explore/tags/brahmasarovar/",
+        "board_handle": "haryanatourism.official",
+        "board_url": "https://www.instagram.com/haryanatourism.official/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=29.9695,76.8783",
+        "search": "https://www.google.com/search?q=Brahma%20Sarovar%20%26%20CyberHub%20Haryana%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "mumbai-marine-drive",
+      "name": "Marine Drive & Gateway of India",
+      "category": "place",
+      "subcategory": "Coastal Promenade",
+      "state": "Maharashtra",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Mumbai",
+      "lat": 18.9432,
+      "lng": 72.8235,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "Free",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Open 24h · Queen's Necklace glows after 6:30 PM"
+      },
+      "best_window": "5:45 PM – 11:00 PM",
+      "peak_hours": [
+        18,
+        22
+      ],
+      "tags": [
+        "Sunset",
+        "Art Deco",
+        "Sea Breeze",
+        "Iconic"
+      ],
+      "vibe_summary": "Sweeping 3.6 km Art Deco sea curve glowing golden over the Arabian Sea—Mumbai's unbeatable late-night hangout.",
+      "insider_tip": "Stroll north from Nariman Point at dusk, then detour into Kala Ghoda or Colaba for dinner.",
+      "baseline_crowd": 77,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "maharashtratourism",
+        "url": "https://www.instagram.com/maharashtratourism/",
+        "kind": "official_board",
+        "hashtag": "MarineDriveMumbai",
+        "hashtag_url": "https://www.instagram.com/explore/tags/marinedrivemumbai/",
+        "board_handle": "maharashtratourism",
+        "board_url": "https://www.instagram.com/maharashtratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=18.9432,72.8235",
+        "search": "https://www.google.com/search?q=Marine%20Drive%20%26%20Gateway%20of%20India%20Maharashtra%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "bastian-mumbai",
+      "name": "Bastian – At The Top",
+      "category": "party",
+      "subcategory": "Skyline Supper Club",
+      "state": "Maharashtra",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Dadar West, Mumbai",
+      "lat": 19.0195,
+      "lng": 72.8427,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "19:00",
+          "01:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Dinner & late-night cocktail club · Reservations essential"
+      },
+      "best_window": "10:00 PM – 1:15 AM",
+      "peak_hours": [
+        22,
+        1
+      ],
+      "tags": [
+        "Luxury",
+        "Rooftop",
+        "Cocktails",
+        "DJ Nights"
+      ],
+      "vibe_summary": "48th-floor sky-high spectacle mixing panoramic Mumbai skyline views, indulgent seafood plates, and electric DJ sets.",
+      "insider_tip": "Lock tables weeks ahead for festive weekends; strict smart-glam dress code enforced.",
+      "baseline_crowd": 86,
+      "wait_mins_base": 25,
+      "instagram": {
+        "handle": "bastianmumbai",
+        "url": "https://www.instagram.com/bastianmumbai/",
+        "kind": "official_venue",
+        "hashtag": "BastianMumbai",
+        "hashtag_url": "https://www.instagram.com/explore/tags/bastianmumbai/",
+        "board_handle": "maharashtratourism",
+        "board_url": "https://www.instagram.com/maharashtratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=19.0195,72.8427",
+        "search": "https://www.google.com/search?q=Bastian%20%E2%80%93%20At%20The%20Top%20Maharashtra%20travel%20live%20info"
+      },
+      "dress_code": "Upscale / Smart Glam"
+    },
+    {
+      "id": "subko-mumbai",
+      "name": "Subko Specialty Coffee Roasters",
+      "category": "cafe",
+      "subcategory": "Craft Roastery",
+      "state": "Maharashtra",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Bandra West, Mumbai",
+      "lat": 19.0544,
+      "lng": 72.8295,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "22:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Specialty cacao, coffee & sourdough"
+      },
+      "best_window": "9:00 AM – 12:30 PM",
+      "peak_hours": [
+        10,
+        16
+      ],
+      "tags": [
+        "Specialty Coffee",
+        "Craft Cacao",
+        "Bakery",
+        "Bandra"
+      ],
+      "vibe_summary": "India's celebrated design-forward roastery champions single-origin Indian coffee, craft cacao, and flaky pastries.",
+      "insider_tip": "Pick up a tin of South Indian filter-inspired cold brew or limited-edition micro-lot beans.",
+      "baseline_crowd": 69,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "subkocoffee",
+        "url": "https://www.instagram.com/subkocoffee/",
+        "kind": "official_venue",
+        "hashtag": "SubkoCoffee",
+        "hashtag_url": "https://www.instagram.com/explore/tags/subkocoffee/",
+        "board_handle": "maharashtratourism",
+        "board_url": "https://www.instagram.com/maharashtratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=19.0544,72.8295",
+        "search": "https://www.google.com/search?q=Subko%20Specialty%20Coffee%20Roasters%20Maharashtra%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "leopold-mumbai",
+      "name": "Leopold Cafe & Bar",
+      "category": "cafe",
+      "subcategory": "Historic Irani Bar",
+      "state": "Maharashtra",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Colaba, Mumbai",
+      "lat": 18.9219,
+      "lng": 72.8316,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.5,
+      "hours": {
+        "default": [
+          "07:30",
+          "00:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Buzzing Colaba Causeway landmark since 1871"
+      },
+      "best_window": "5:00 PM – 10:00 PM",
+      "peak_hours": [
+        19,
+        22
+      ],
+      "tags": [
+        "Heritage",
+        "Colaba",
+        "All-Day",
+        "Classic"
+      ],
+      "vibe_summary": "Legendary 1871 Irani cafe pulsing with backpackers, locals, cold beer towers, and lively Bombay nostalgia.",
+      "insider_tip": "Ideal post-walk stop right off Colaba Causeway before catching twilight near the Gateway.",
+      "baseline_crowd": 74,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "leopoldcafemumbai",
+        "url": "https://www.instagram.com/leopoldcafemumbai/",
+        "kind": "official_venue",
+        "hashtag": "LeopoldCafeMumbai",
+        "hashtag_url": "https://www.instagram.com/explore/tags/leopoldcafemumbai/",
+        "board_handle": "maharashtratourism",
+        "board_url": "https://www.instagram.com/maharashtratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=18.9219,72.8316",
+        "search": "https://www.google.com/search?q=Leopold%20Cafe%20%26%20Bar%20Maharashtra%20travel%20live%20info"
+      },
+      "wifi": "Moderate"
+    },
+    {
+      "id": "ajanta-ellora",
+      "name": "Ajanta & Ellora Caves",
+      "category": "place",
+      "subcategory": "UNESCO Rock-Cut",
+      "state": "Maharashtra",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Chhatrapati Sambhajinagar",
+      "lat": 20.0258,
+      "lng": 75.178,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "08:00",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Ajanta closed Mon · Ellora closed Tue"
+      },
+      "best_window": "8:30 AM – 12:00 PM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "UNESCO",
+        "Ancient Art",
+        "History",
+        "Sculpture"
+      ],
+      "vibe_summary": "Monolithic rock-cut temples and painted Buddhist caves carved directly into volcanic basalt cliffs over 1,500 years ago.",
+      "insider_tip": "Do not miss Ellora's Kailasa Temple (Cave 16)—carved top-down from a single colossal mountain rock.",
+      "baseline_crowd": 54,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "maharashtratourism",
+        "url": "https://www.instagram.com/maharashtratourism/",
+        "kind": "official_board",
+        "hashtag": "ElloraCaves",
+        "hashtag_url": "https://www.instagram.com/explore/tags/elloracaves/",
+        "board_handle": "maharashtratourism",
+        "board_url": "https://www.instagram.com/maharashtratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=20.0258,75.178",
+        "search": "https://www.google.com/search?q=Ajanta%20%26%20Ellora%20Caves%20Maharashtra%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "rann-of-kutch",
+      "name": "Great Rann of Kutch",
+      "category": "place",
+      "subcategory": "White Salt Desert",
+      "state": "Gujarat",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Bhuj / Dhordo",
+      "lat": 23.7337,
+      "lng": 69.8597,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "06:00",
+          "22:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Permit required · Peak Rann Utsav season Nov–Feb"
+      },
+      "best_window": "5:00 PM – 8:30 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Salt Desert",
+        "Full Moon",
+        "Culture",
+        "Winter Peak"
+      ],
+      "vibe_summary": "Infinite blinding-white salt flat shimmering silver under winter full moons and blazing pink sunsets.",
+      "insider_tip": "Obtain your online permit before Dhordo checkpoint; evenings are crisp and windy—pack warm shawls.",
+      "baseline_crowd": 66,
+      "wait_mins_base": 12,
+      "instagram": {
+        "handle": "gujarattourism",
+        "url": "https://www.instagram.com/gujarattourism/",
+        "kind": "official_board",
+        "hashtag": "RannOfKutch",
+        "hashtag_url": "https://www.instagram.com/explore/tags/rannofkutch/",
+        "board_handle": "gujarattourism",
+        "board_url": "https://www.instagram.com/gujarattourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=23.7337,69.8597",
+        "search": "https://www.google.com/search?q=Great%20Rann%20of%20Kutch%20Gujarat%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "statue-of-unity",
+      "name": "Statue of Unity & Valley of Flowers",
+      "category": "place",
+      "subcategory": "Monument & Hills",
+      "state": "Gujarat",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Kevadia",
+      "lat": 21.838,
+      "lng": 73.7191,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Closed Mondays · Evening projection mapping show"
+      },
+      "best_window": "9:00 AM – 11:30 AM",
+      "peak_hours": [
+        11,
+        17
+      ],
+      "tags": [
+        "Monument",
+        "River View",
+        "Family",
+        "Architecture"
+      ],
+      "vibe_summary": "World's tallest statue soaring above the Narmada River gorge framed by botanical gardens and Satpura hills.",
+      "insider_tip": "Pre-book Viewing Gallery tickets online, especially during late-December holiday rush.",
+      "baseline_crowd": 70,
+      "wait_mins_base": 20,
+      "instagram": {
+        "handle": "gujarattourism",
+        "url": "https://www.instagram.com/gujarattourism/",
+        "kind": "official_board",
+        "hashtag": "StatueOfUnity",
+        "hashtag_url": "https://www.instagram.com/explore/tags/statueofunity/",
+        "board_handle": "gujarattourism",
+        "board_url": "https://www.instagram.com/gujarattourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=21.838,73.7191",
+        "search": "https://www.google.com/search?q=Statue%20of%20Unity%20%26%20Valley%20of%20Flowers%20Gujarat%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "diu-nagoa",
+      "name": "Diu Fort & Nagoa Beach",
+      "category": "place",
+      "subcategory": "Coastal Island UT",
+      "state": "Dadra & Nagar Haveli and Daman & Diu",
+      "region": "west",
+      "goa_subregion": null,
+      "area": "Diu",
+      "lat": 20.7144,
+      "lng": 70.9874,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "Free",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "06:00",
+          "20:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Peaceful coastal fort & palm crescent beach"
+      },
+      "best_window": "4:30 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Beach",
+        "Portuguese Fort",
+        "Quiet",
+        "Sunset"
+      ],
+      "vibe_summary": "Laid-back Portuguese-era island blending calm turquoise coves, crumbling sea bastions, and sleepy pastel lanes.",
+      "insider_tip": "Rent a scooter along the sunset cliff loop near INS Khukri Memorial for empty ocean horizons.",
+      "baseline_crowd": 41,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "incredibleindia",
+        "url": "https://www.instagram.com/incredibleindia/",
+        "kind": "official_board",
+        "hashtag": "DiuTourism",
+        "hashtag_url": "https://www.instagram.com/explore/tags/diutourism/",
+        "board_handle": "incredibleindia",
+        "board_url": "https://www.instagram.com/incredibleindia/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=20.7144,70.9874",
+        "search": "https://www.google.com/search?q=Diu%20Fort%20%26%20Nagoa%20Beach%20Dadra%20%26%20Nagar%20Haveli%20and%20Daman%20%26%20Diu%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "alleppey-backwaters",
+      "name": "Alleppey Backwaters & Houseboats",
+      "category": "place",
+      "subcategory": "Tropical Canals",
+      "state": "Kerala",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Alappuzha",
+      "lat": 9.4981,
+      "lng": 76.3388,
+      "image": "/assets/india-kerala.jpg",
+      "price_tier": "$$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:30",
+          "18:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Shikaras & Kettuvallams active all day · Peak Dec season"
+      },
+      "best_window": "6:30 AM – 10:00 AM",
+      "peak_hours": [
+        11,
+        17
+      ],
+      "tags": [
+        "Houseboat",
+        "Sunrise",
+        "Palm Canals",
+        "Slow Travel"
+      ],
+      "vibe_summary": "Emerald lagoons threaded by sleepy villages, coconut groves, and gliding thatched wooden houseboats.",
+      "insider_tip": "Book a smaller country-canoe sunrise cruise through narrow village canals that big houseboats can't enter.",
+      "baseline_crowd": 62,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "keralatourism",
+        "url": "https://www.instagram.com/keralatourism/",
+        "kind": "official_board",
+        "hashtag": "AlleppeyBackwaters",
+        "hashtag_url": "https://www.instagram.com/explore/tags/alleppeybackwaters/",
+        "board_handle": "keralatourism",
+        "board_url": "https://www.instagram.com/keralatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=9.4981,76.3388",
+        "search": "https://www.google.com/search?q=Alleppey%20Backwaters%20%26%20Houseboats%20Kerala%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "munnar-tea",
+      "name": "Munnar Tea Estates & Kolukkumalai",
+      "category": "place",
+      "subcategory": "Misty Highlands",
+      "state": "Kerala",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Munnar",
+      "lat": 10.0889,
+      "lng": 77.0595,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "05:30",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Peak misty winter mornings · Sunrise jeeps start 4:30 AM"
+      },
+      "best_window": "6:00 AM – 10:00 AM",
+      "peak_hours": [
+        8,
+        12
+      ],
+      "tags": [
+        "Tea Hills",
+        "Sunrise",
+        "Clouds",
+        "Cool Weather"
+      ],
+      "vibe_summary": "Sculpted velvet-green Western Ghats hills blanketed in swirling morning cloud and aromatic spice trails.",
+      "insider_tip": "Head up to Kolukkumalai—the world's highest organic tea plantation—for a cinematic cloud-sea sunrise.",
+      "baseline_crowd": 60,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "keralatourism",
+        "url": "https://www.instagram.com/keralatourism/",
+        "kind": "official_board",
+        "hashtag": "Munnar",
+        "hashtag_url": "https://www.instagram.com/explore/tags/munnar/",
+        "board_handle": "keralatourism",
+        "board_url": "https://www.instagram.com/keralatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=10.0889,77.0595",
+        "search": "https://www.google.com/search?q=Munnar%20Tea%20Estates%20%26%20Kolukkumalai%20Kerala%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "varkala-cliff",
+      "name": "Varkala Cliff & Black Sand Beach",
+      "category": "place",
+      "subcategory": "Cliffside Beach",
+      "state": "Kerala",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Varkala",
+      "lat": 8.7379,
+      "lng": 76.7163,
+      "image": "/assets/hero-goa-sunset.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Cliff cafes & sunset decks open ~7:30 AM–10:30 PM"
+      },
+      "best_window": "4:30 PM – 8:30 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Cliffside",
+        "Surf",
+        "Sunset",
+        "Cafes"
+      ],
+      "vibe_summary": "Dramatic red laterite cliffs lined with bohemian yoga cafes towering directly over golden-amber surf breaks.",
+      "insider_tip": "Walk north past the helipad toward Odayam & Edava beaches for serene untouched coastline.",
+      "baseline_crowd": 64,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "keralatourism",
+        "url": "https://www.instagram.com/keralatourism/",
+        "kind": "official_board",
+        "hashtag": "VarkalaCliff",
+        "hashtag_url": "https://www.instagram.com/explore/tags/varkalacliff/",
+        "board_handle": "keralatourism",
+        "board_url": "https://www.instagram.com/keralatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=8.7379,76.7163",
+        "search": "https://www.google.com/search?q=Varkala%20Cliff%20%26%20Black%20Sand%20Beach%20Kerala%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "kashi-art-kochi",
+      "name": "Kashi Art Café",
+      "category": "cafe",
+      "subcategory": "Courtyard Gallery Cafe",
+      "state": "Kerala",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Fort Kochi",
+      "lat": 9.966,
+      "lng": 76.2425,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:30",
+          "22:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Contemporary art gallery & sunlit courtyard"
+      },
+      "best_window": "9:00 AM – 12:30 PM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "Art Gallery",
+        "Chocolate Cake",
+        "Fort Kochi",
+        "Brunch"
+      ],
+      "vibe_summary": "Fort Kochi's iconic whitewashed gallery-cafe serving famed chocolate cake, spiced coffee, and rotating local art.",
+      "insider_tip": "Pair with a morning stroll past Chinese Fishing Nets and Jew Town antique lanes.",
+      "baseline_crowd": 61,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "kashiartcafe",
+        "url": "https://www.instagram.com/kashiartcafe/",
+        "kind": "official_venue",
+        "hashtag": "KashiArtCafe",
+        "hashtag_url": "https://www.instagram.com/explore/tags/kashiartcafe/",
+        "board_handle": "keralatourism",
+        "board_url": "https://www.instagram.com/keralatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=9.966,76.2425",
+        "search": "https://www.google.com/search?q=Kashi%20Art%20Caf%C3%A9%20Kerala%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "hampi-ruins",
+      "name": "Hampi Temple Ruins & Matanga Hill",
+      "category": "place",
+      "subcategory": "UNESCO Boulder Kingdom",
+      "state": "Karnataka",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Hampi",
+      "lat": 15.335,
+      "lng": 76.46,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Temples dawn–dusk · Matanga sunrise/sunset iconic"
+      },
+      "best_window": "5:45 AM – 9:00 AM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "UNESCO",
+        "Sunrise",
+        "Boulders",
+        "Cycling"
+      ],
+      "vibe_summary": "Surreal Martian boulder-strewn river valley holding the breathtaking Vijayanagara stone chariot and carved ruins.",
+      "insider_tip": "Rent a bicycle for the Royal Enclosure loop, then cross the Tungabhadra by coracle boat to Sanapur Lake.",
+      "baseline_crowd": 58,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "karnatakatourism",
+        "url": "https://www.instagram.com/karnatakatourism/",
+        "kind": "official_board",
+        "hashtag": "Hampi",
+        "hashtag_url": "https://www.instagram.com/explore/tags/hampi/",
+        "board_handle": "karnatakatourism",
+        "board_url": "https://www.instagram.com/karnatakatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=15.335,76.46",
+        "search": "https://www.google.com/search?q=Hampi%20Temple%20Ruins%20%26%20Matanga%20Hill%20Karnataka%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "coorg-gokarna",
+      "name": "Gokarna Om Beach & Kudle Cliff",
+      "category": "place",
+      "subcategory": "Laid-Back Coast",
+      "state": "Karnataka",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Gokarna",
+      "lat": 14.5194,
+      "lng": 74.3186,
+      "image": "/assets/goa-palolem.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Beach trail open all day · Shacks active ~7:30 AM–10 PM"
+      },
+      "best_window": "4:00 PM – 6:30 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Beach Trek",
+        "Sunset",
+        "Chill",
+        "South Coast"
+      ],
+      "vibe_summary": "Raw palm-framed coves connected by a scenic coastal cliff hike—India's calmer spiritual cousin to Goa.",
+      "insider_tip": "Hike from Kudle to Om, Half Moon, and Paradise Beach in late afternoon with plenty of water.",
+      "baseline_crowd": 53,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "karnatakatourism",
+        "url": "https://www.instagram.com/karnatakatourism/",
+        "kind": "official_board",
+        "hashtag": "Gokarna",
+        "hashtag_url": "https://www.instagram.com/explore/tags/gokarna/",
+        "board_handle": "karnatakatourism",
+        "board_url": "https://www.instagram.com/karnatakatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=14.5194,74.3186",
+        "search": "https://www.google.com/search?q=Gokarna%20Om%20Beach%20%26%20Kudle%20Cliff%20Karnataka%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "toit-bengaluru",
+      "name": "Toit Brewpub Indiranagar",
+      "category": "party",
+      "subcategory": "Craft Brewery & Nightlife",
+      "state": "Karnataka",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Bengaluru",
+      "lat": 12.9788,
+      "lng": 77.6407,
+      "image": "/assets/goa-party.jpg",
+      "price_tier": "$$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "12:00",
+          "01:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Buzzing Indiranagar craft-beer institution"
+      },
+      "best_window": "7:30 PM – 11:30 PM",
+      "peak_hours": [
+        20,
+        23
+      ],
+      "tags": [
+        "Craft Beer",
+        "Indiranagar",
+        "High Energy",
+        "Food"
+      ],
+      "vibe_summary": "Bengaluru's quintessential brick-walled microbrewery pouring Tintin Wit and Basmati Blonde to packed joyful rooms.",
+      "insider_tip": "Arrive before 7 PM on Fridays and Saturdays to beat the 45-minute Indiranagar waitlist.",
+      "baseline_crowd": 84,
+      "wait_mins_base": 25,
+      "instagram": {
+        "handle": "toitbeerco",
+        "url": "https://www.instagram.com/toitbeerco/",
+        "kind": "official_venue",
+        "hashtag": "ToitBeerCo",
+        "hashtag_url": "https://www.instagram.com/explore/tags/toitbeerco/",
+        "board_handle": "karnatakatourism",
+        "board_url": "https://www.instagram.com/karnatakatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=12.9788,77.6407",
+        "search": "https://www.google.com/search?q=Toit%20Brewpub%20Indiranagar%20Karnataka%20travel%20live%20info"
+      },
+      "dress_code": "Casual chic"
+    },
+    {
+      "id": "araku-bengaluru",
+      "name": "Araku Coffee Indiranagar",
+      "category": "cafe",
+      "subcategory": "Flagship Coffee Lab",
+      "state": "Karnataka",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Bengaluru",
+      "lat": 12.9708,
+      "lng": 77.6401,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "08:00",
+          "23:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Multi-level architectural specialty roastery"
+      },
+      "best_window": "9:00 AM – 1:00 PM",
+      "peak_hours": [
+        10,
+        17
+      ],
+      "tags": [
+        "Single Origin",
+        "Fast Wi-Fi",
+        "Design",
+        "Pour-Over"
+      ],
+      "vibe_summary": "Award-winning biodynamic Eastern Ghats coffee served inside a sunlit sculptural Indiranagar coffee flagship.",
+      "insider_tip": "Head to the mezzanine pour-over bar and sample their seasonal fermented experimental lots.",
+      "baseline_crowd": 64,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "arakucoffeein",
+        "url": "https://www.instagram.com/arakucoffeein/",
+        "kind": "official_venue",
+        "hashtag": "ArakuCoffee",
+        "hashtag_url": "https://www.instagram.com/explore/tags/arakucoffee/",
+        "board_handle": "karnatakatourism",
+        "board_url": "https://www.instagram.com/karnatakatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=12.9708,77.6401",
+        "search": "https://www.google.com/search?q=Araku%20Coffee%20Indiranagar%20Karnataka%20travel%20live%20info"
+      },
+      "wifi": "Very fast"
+    },
+    {
+      "id": "ooty-mahabalipuram",
+      "name": "Mahabalipuram Shore Temple & Ooty",
+      "category": "place",
+      "subcategory": "Coastal & Hill Heritage",
+      "state": "Tamil Nadu",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Mahabalipuram",
+      "lat": 12.6162,
+      "lng": 80.1993,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Shore Temple 6 AM–6 PM · Crisp Bay of Bengal sunrise"
+      },
+      "best_window": "6:00 AM – 8:30 AM",
+      "peak_hours": [
+        10,
+        17
+      ],
+      "tags": [
+        "UNESCO",
+        "Sunrise",
+        "Stone Carving",
+        "Sea Breeze"
+      ],
+      "vibe_summary": "8th-century Pallava granite shrines standing right against rolling surf along the Coromandel coast.",
+      "insider_tip": "Come right at sunrise for golden light off the waves before day-tripper buses roll down from Chennai.",
+      "baseline_crowd": 55,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "tntourismofficial",
+        "url": "https://www.instagram.com/tntourismofficial/",
+        "kind": "official_board",
+        "hashtag": "Mahabalipuram",
+        "hashtag_url": "https://www.instagram.com/explore/tags/mahabalipuram/",
+        "board_handle": "tntourismofficial",
+        "board_url": "https://www.instagram.com/tntourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=12.6162,80.1993",
+        "search": "https://www.google.com/search?q=Mahabalipuram%20Shore%20Temple%20%26%20Ooty%20Tamil%20Nadu%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "amethyst-chennai",
+      "name": "Amethyst Café",
+      "category": "cafe",
+      "subcategory": "Heritage Mansion Cafe",
+      "state": "Tamil Nadu",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Royapettah, Chennai",
+      "lat": 13.0588,
+      "lng": 80.2602,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "10:00",
+          "22:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Restored colonial bungalow amidst wild gardens"
+      },
+      "best_window": "4:00 PM – 7:00 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Garden",
+        "Heritage",
+        "Boutique",
+        "Quiet"
+      ],
+      "vibe_summary": "An oasis of calm inside a sprawling restored Chennai bungalow—frangipani canopies, boutique design, and crisp iced teas.",
+      "insider_tip": "Grab the shaded veranda table overlooking the courtyard pond during late-afternoon breeze.",
+      "baseline_crowd": 49,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "theamethyststore",
+        "url": "https://www.instagram.com/theamethyststore/",
+        "kind": "official_venue",
+        "hashtag": "AmethystChennai",
+        "hashtag_url": "https://www.instagram.com/explore/tags/amethystchennai/",
+        "board_handle": "tntourismofficial",
+        "board_url": "https://www.instagram.com/tntourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=13.0588,80.2602",
+        "search": "https://www.google.com/search?q=Amethyst%20Caf%C3%A9%20Tamil%20Nadu%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "charminar-hyderabad",
+      "name": "Charminar & Golconda Fort",
+      "category": "place",
+      "subcategory": "Deccan Heritage",
+      "state": "Telangana",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Hyderabad",
+      "lat": 17.3616,
+      "lng": 78.4747,
+      "image": "/assets/india-varanasi.jpg",
+      "price_tier": "$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "09:00",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Charminar till 5:30 PM · Laad Bazaar glowing till midnight"
+      },
+      "best_window": "5:30 PM – 9:30 PM",
+      "peak_hours": [
+        18,
+        22
+      ],
+      "tags": [
+        "Iconic",
+        "Street Food",
+        "Bazaar",
+        "Night Glow"
+      ],
+      "vibe_summary": "Iconic 1591 four-minaret granite arch crowned by bustling bangle bazaars, Irani chai, and legendary midnight biryani.",
+      "insider_tip": "Stop by Nimrah Cafe for warm Osmania biscuits & Irani chai facing the illuminated Charminar facade.",
+      "baseline_crowd": 82,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "t_tourism",
+        "url": "https://www.instagram.com/t_tourism/",
+        "kind": "official_board",
+        "hashtag": "CharminarHyderabad",
+        "hashtag_url": "https://www.instagram.com/explore/tags/charminarhyderabad/",
+        "board_handle": "t_tourism",
+        "board_url": "https://www.instagram.com/t_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=17.3616,78.4747",
+        "search": "https://www.google.com/search?q=Charminar%20%26%20Golconda%20Fort%20Telangana%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "roastery-hyderabad",
+      "name": "Roastery Coffee House",
+      "category": "cafe",
+      "subcategory": "Bungalow Roastery",
+      "state": "Telangana",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Banjara Hills, Hyderabad",
+      "lat": 17.4198,
+      "lng": 78.4352,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "23:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Lush garden courtyard & cranberry coffee"
+      },
+      "best_window": "10:00 AM – 6:00 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Cranberry Coffee",
+        "Garden",
+        "Fast Wi-Fi",
+        "Nomad"
+      ],
+      "vibe_summary": "Cult Indian specialty coffee house known for its sparkling cranberry espresso inside a serene Banjara Hills villa.",
+      "insider_tip": "Best courtyard light hits between 4 PM and 6 PM; outdoor seating fills swiftly on weekends.",
+      "baseline_crowd": 66,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "roasterycoffeehouseindia",
+        "url": "https://www.instagram.com/roasterycoffeehouseindia/",
+        "kind": "official_venue",
+        "hashtag": "RoasteryCoffeeHouse",
+        "hashtag_url": "https://www.instagram.com/explore/tags/roasterycoffeehouse/",
+        "board_handle": "t_tourism",
+        "board_url": "https://www.instagram.com/t_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=17.4198,78.4352",
+        "search": "https://www.google.com/search?q=Roastery%20Coffee%20House%20Telangana%20travel%20live%20info"
+      },
+      "wifi": "Very fast"
+    },
+    {
+      "id": "araku-vizag",
+      "name": "Araku Valley & RK Beach",
+      "category": "place",
+      "subcategory": "Coffee Valley & Coast",
+      "state": "Andhra Pradesh",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Visakhapatnam",
+      "lat": 18.3273,
+      "lng": 82.8775,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Scenic Vistadome rail morning ride · Borra Caves 10 AM–5 PM"
+      },
+      "best_window": "7:00 AM – 11:30 AM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "Coffee Hills",
+        "Train Ride",
+        "Waterfalls",
+        "Nature"
+      ],
+      "vibe_summary": "Mist-wrapped Eastern Ghats tribal valley famed for organic Arabica plantations, dramatic limestone caves, and train vistas.",
+      "insider_tip": "Book the glass-roofed Vistadome train from Visakhapatnam for 58 tunnels across mountain bridges.",
+      "baseline_crowd": 48,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "aptourismofficial",
+        "url": "https://www.instagram.com/aptourismofficial/",
+        "kind": "official_board",
+        "hashtag": "ArakuValley",
+        "hashtag_url": "https://www.instagram.com/explore/tags/arakuvalley/",
+        "board_handle": "aptourismofficial",
+        "board_url": "https://www.instagram.com/aptourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=18.3273,82.8775",
+        "search": "https://www.google.com/search?q=Araku%20Valley%20%26%20RK%20Beach%20Andhra%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "puducherry-whitetown",
+      "name": "White Town & Promenade Beach",
+      "category": "place",
+      "subcategory": "French Quarter",
+      "state": "Puducherry",
+      "region": "south",
+      "goa_subregion": null,
+      "area": "Puducherry",
+      "lat": 11.9338,
+      "lng": 79.8342,
+      "image": "/assets/goa-fontainhas.jpg",
+      "price_tier": "Free",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "00:00",
+          "23:59"
+        ],
+        "is_24h": true,
+        "schedule_note": "Car-free evening Promenade · Cafes open ~8 AM–10:30 PM"
+      },
+      "best_window": "6:30 AM – 9:30 AM or 5 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "French Quarter",
+        "Cafes",
+        "Cycling",
+        "Bougainvillea"
+      ],
+      "vibe_summary": "Mustard-yellow colonial mansions dripping with magenta bougainvillea beside breezy Bay of Bengal sunrise waves.",
+      "insider_tip": "Rent a bicycle at 6:30 AM for golden light across Rue Romain Rolland and fresh croissants.",
+      "baseline_crowd": 57,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "puducherry_tourism",
+        "url": "https://www.instagram.com/puducherry_tourism/",
+        "kind": "official_board",
+        "hashtag": "PondicherryWhiteTown",
+        "hashtag_url": "https://www.instagram.com/explore/tags/pondicherrywhitetown/",
+        "board_handle": "puducherry_tourism",
+        "board_url": "https://www.instagram.com/puducherry_tourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=11.9338,79.8342",
+        "search": "https://www.google.com/search?q=White%20Town%20%26%20Promenade%20Beach%20Puducherry%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "darjeeling-tiger-hill",
+      "name": "Darjeeling Tiger Hill & Tea Gardens",
+      "category": "place",
+      "subcategory": "Himalayan Tea Town",
+      "state": "West Bengal",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Darjeeling",
+      "lat": 27.036,
+      "lng": 88.2627,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "04:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Tiger Hill sunrise viewing ~5:45 AM IST in winter"
+      },
+      "best_window": "5:00 AM – 9:00 AM",
+      "peak_hours": [
+        5,
+        11
+      ],
+      "tags": [
+        "Kanchenjunga",
+        "Sunrise",
+        "Toy Train",
+        "Tea"
+      ],
+      "vibe_summary": "Crisp mountain mornings watching first golden sun ignite Kanchenjunga above terraced Darjeeling first-flush estates.",
+      "insider_tip": "Winter skies are the clearest of the year for Kanchenjunga views—leave town by 4:15 AM.",
+      "baseline_crowd": 62,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "wbtourismofficial",
+        "url": "https://www.instagram.com/wbtourismofficial/",
+        "kind": "official_board",
+        "hashtag": "Darjeeling",
+        "hashtag_url": "https://www.instagram.com/explore/tags/darjeeling/",
+        "board_handle": "wbtourismofficial",
+        "board_url": "https://www.instagram.com/wbtourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=27.036,88.2627",
+        "search": "https://www.google.com/search?q=Darjeeling%20Tiger%20Hill%20%26%20Tea%20Gardens%20West%20Bengal%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "glenarys-darjeeling",
+      "name": "Glenary’s Bakery & Cafe",
+      "category": "cafe",
+      "subcategory": "Colonial Heritage Bakery",
+      "state": "West Bengal",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Darjeeling",
+      "lat": 27.0434,
+      "lng": 88.2654,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "07:30",
+          "21:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Rooftop tea deck & classic bakery"
+      },
+      "best_window": "8:30 AM – 11:30 AM",
+      "peak_hours": [
+        10,
+        17
+      ],
+      "tags": [
+        "Heritage",
+        "Bakery",
+        "Mountain View",
+        "Tea"
+      ],
+      "vibe_summary": "Century-old whitewashed mountain bakery serving warm mince pies, hot chocolate, and sweeping valley views.",
+      "insider_tip": "Grab the glassed upper terrace tables in the morning for clear sunlit views of the peaks.",
+      "baseline_crowd": 65,
+      "wait_mins_base": 12,
+      "instagram": {
+        "handle": "glenarys",
+        "url": "https://www.instagram.com/glenarys/",
+        "kind": "official_venue",
+        "hashtag": "Glenarys",
+        "hashtag_url": "https://www.instagram.com/explore/tags/glenarys/",
+        "board_handle": "wbtourismofficial",
+        "board_url": "https://www.instagram.com/wbtourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=27.0434,88.2654",
+        "search": "https://www.google.com/search?q=Glenary%E2%80%99s%20Bakery%20%26%20Cafe%20West%20Bengal%20travel%20live%20info"
+      },
+      "wifi": "Moderate"
+    },
+    {
+      "id": "flurys-kolkata",
+      "name": "Flurys Park Street",
+      "category": "cafe",
+      "subcategory": "Iconic Tea Room",
+      "state": "West Bengal",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Park Street, Kolkata",
+      "lat": 22.5535,
+      "lng": 88.3526,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "07:30",
+          "23:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Magical lights along Park Street in late Dec"
+      },
+      "best_window": "8:30 AM – 11:00 AM or 5 PM",
+      "peak_hours": [
+        17,
+        21
+      ],
+      "tags": [
+        "Christmas Lights",
+        "Heritage",
+        "Bakery",
+        "Kolkata"
+      ],
+      "vibe_summary": "Kolkata's 1927 Swiss-style tea room roaring with nostalgic charm, rum balls, and festive December Park Street glow.",
+      "insider_tip": "Late December Christmas–NYE week sees Park Street lit like a festival—expect cheerful queues.",
+      "baseline_crowd": 79,
+      "wait_mins_base": 20,
+      "instagram": {
+        "handle": "flurysindia",
+        "url": "https://www.instagram.com/flurysindia/",
+        "kind": "official_venue",
+        "hashtag": "FlurysKolkata",
+        "hashtag_url": "https://www.instagram.com/explore/tags/fluryskolkata/",
+        "board_handle": "wbtourismofficial",
+        "board_url": "https://www.instagram.com/wbtourismofficial/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=22.5535,88.3526",
+        "search": "https://www.google.com/search?q=Flurys%20Park%20Street%20West%20Bengal%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "konark-odisha",
+      "name": "Konark Sun Temple & Puri Beach",
+      "category": "place",
+      "subcategory": "UNESCO Marvel",
+      "state": "Odisha",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Konark / Puri",
+      "lat": 19.8876,
+      "lng": 86.0945,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "20:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open sunrise–sunset · Evening light show"
+      },
+      "best_window": "6:30 AM – 9:30 AM",
+      "peak_hours": [
+        10,
+        16
+      ],
+      "tags": [
+        "UNESCO",
+        "Sculpture",
+        "Coast",
+        "Sunrise"
+      ],
+      "vibe_summary": "13th-century stone chariot pulled by seven carved horses aligned to catch the very first rays off the Bay of Bengal.",
+      "insider_tip": "Drive the scenic Marine Drive straight between Konark and Puri's Golden Beach.",
+      "baseline_crowd": 58,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "odishatourism_",
+        "url": "https://www.instagram.com/odishatourism_/",
+        "kind": "official_board",
+        "hashtag": "KonarkSunTemple",
+        "hashtag_url": "https://www.instagram.com/explore/tags/konarksuntemple/",
+        "board_handle": "odishatourism_",
+        "board_url": "https://www.instagram.com/odishatourism_/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=19.8876,86.0945",
+        "search": "https://www.google.com/search?q=Konark%20Sun%20Temple%20%26%20Puri%20Beach%20Odisha%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "bodh-gaya-bihar",
+      "name": "Mahabodhi Temple & Nalanda",
+      "category": "place",
+      "subcategory": "UNESCO Spiritual",
+      "state": "Bihar",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Bodh Gaya",
+      "lat": 24.6961,
+      "lng": 84.9914,
+      "image": "/assets/india-varanasi.jpg",
+      "price_tier": "Free",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "05:00",
+          "21:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Phone-free inner sanctum serenity"
+      },
+      "best_window": "5:30 AM – 8:30 AM",
+      "peak_hours": [
+        7,
+        17
+      ],
+      "tags": [
+        "UNESCO",
+        "Meditation",
+        "History",
+        "Peaceful"
+      ],
+      "vibe_summary": "Sacred Bodhi Tree sanctuary where the Buddha attained enlightenment, ringed by monasteries from across Asia.",
+      "insider_tip": "Phones stay at the entrance locker; enjoy unhurried morning chanting beneath the lanterns.",
+      "baseline_crowd": 49,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "tourismbihargov",
+        "url": "https://www.instagram.com/tourismbihargov/",
+        "kind": "official_board",
+        "hashtag": "BodhGaya",
+        "hashtag_url": "https://www.instagram.com/explore/tags/bodhgaya/",
+        "board_handle": "tourismbihargov",
+        "board_url": "https://www.instagram.com/tourismbihargov/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=24.6961,84.9914",
+        "search": "https://www.google.com/search?q=Mahabodhi%20Temple%20%26%20Nalanda%20Bihar%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "hundru-jharkhand",
+      "name": "Hundru Falls & Netarhat",
+      "category": "place",
+      "subcategory": "Plateau Waterfall",
+      "state": "Jharkhand",
+      "region": "east",
+      "goa_subregion": null,
+      "area": "Ranchi",
+      "lat": 23.4508,
+      "lng": 85.6679,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.6,
+      "hours": {
+        "default": [
+          "07:00",
+          "17:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Best viewed in bright daylight · Clear winter water flow"
+      },
+      "best_window": "9:00 AM – 1:00 PM",
+      "peak_hours": [
+        11,
+        14
+      ],
+      "tags": [
+        "Waterfall",
+        "Nature",
+        "Day Trip",
+        "Quiet"
+      ],
+      "vibe_summary": "Dramatic 98m Subarnarekha River cascade plunging through wooded Chota Nagpur granite cliffs.",
+      "insider_tip": "Bring good grip shoes for the stone steps down to the misty base pool.",
+      "baseline_crowd": 39,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "jharkhandtourism",
+        "url": "https://www.instagram.com/jharkhandtourism/",
+        "kind": "official_board",
+        "hashtag": "HundruFalls",
+        "hashtag_url": "https://www.instagram.com/explore/tags/hundrufalls/",
+        "board_handle": "jharkhandtourism",
+        "board_url": "https://www.instagram.com/jharkhandtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=23.4508,85.6679",
+        "search": "https://www.google.com/search?q=Hundru%20Falls%20%26%20Netarhat%20Jharkhand%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "khajuraho-mp",
+      "name": "Khajuraho Temples & Kanha",
+      "category": "place",
+      "subcategory": "UNESCO Architecture",
+      "state": "Madhya Pradesh",
+      "region": "central",
+      "goa_subregion": null,
+      "area": "Khajuraho",
+      "lat": 24.8318,
+      "lng": 79.9199,
+      "image": "/assets/goa-fort.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open sunrise–sunset · Evening heritage sound show"
+      },
+      "best_window": "7:00 AM – 10:00 AM",
+      "peak_hours": [
+        10,
+        16
+      ],
+      "tags": [
+        "UNESCO",
+        "Sculpture",
+        "Wildlife Nearby",
+        "History"
+      ],
+      "vibe_summary": "Lacy sandstone Chandela shrines celebrated worldwide for astonishing medieval sculptural mastery.",
+      "insider_tip": "Pair Western Group temples with a dawn safari south at Panna or Kanha Tiger Reserve.",
+      "baseline_crowd": 44,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "mptourism",
+        "url": "https://www.instagram.com/mptourism/",
+        "kind": "official_board",
+        "hashtag": "Khajuraho",
+        "hashtag_url": "https://www.instagram.com/explore/tags/khajuraho/",
+        "board_handle": "mptourism",
+        "board_url": "https://www.instagram.com/mptourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=24.8318,79.9199",
+        "search": "https://www.google.com/search?q=Khajuraho%20Temples%20%26%20Kanha%20Madhya%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "chitrakote-cg",
+      "name": "Chitrakote Waterfalls",
+      "category": "place",
+      "subcategory": "Horseshoe Falls",
+      "state": "Chhattisgarh",
+      "region": "central",
+      "goa_subregion": null,
+      "area": "Bastar / Jagdalpur",
+      "lat": 19.2072,
+      "lng": 81.7001,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "06:30",
+          "18:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily · Boat rides below the spray in winter"
+      },
+      "best_window": "7:30 AM – 10:30 AM or 4 PM",
+      "peak_hours": [
+        11,
+        16
+      ],
+      "tags": [
+        "Waterfall",
+        "Offbeat",
+        "Sunset",
+        "Nature"
+      ],
+      "vibe_summary": "India's widest horseshoe waterfall roaring across the Indravati River—often called the 'Niagara of India'.",
+      "insider_tip": "Winter flow is crystal clear and calm enough for boats right beneath the shimmering mist.",
+      "baseline_crowd": 33,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "incredibleindia",
+        "url": "https://www.instagram.com/incredibleindia/",
+        "kind": "official_board",
+        "hashtag": "ChitrakoteFalls",
+        "hashtag_url": "https://www.instagram.com/explore/tags/chitrakotefalls/",
+        "board_handle": "incredibleindia",
+        "board_url": "https://www.instagram.com/incredibleindia/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=19.2072,81.7001",
+        "search": "https://www.google.com/search?q=Chitrakote%20Waterfalls%20Chhattisgarh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "cherrapunji-meghalaya",
+      "name": "Cherrapunji & Double Decker Root Bridge",
+      "category": "place",
+      "subcategory": "Living Wonder",
+      "state": "Meghalaya",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Sohra / Dawki",
+      "lat": 25.2512,
+      "lng": 91.6716,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "17:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Dry winter gives glassy Dawki river & sunny hikes"
+      },
+      "best_window": "7:00 AM – 1:00 PM",
+      "peak_hours": [
+        9,
+        13
+      ],
+      "tags": [
+        "Waterfalls",
+        "Trekking",
+        "Offbeat",
+        "Emerald"
+      ],
+      "vibe_summary": "Misty canyons, cascading turquoise falls, and centuries-old living rubber-tree bridges woven over jungle streams.",
+      "insider_tip": "3,500 stone steps down to Nongriat—start by 7 AM and pair with crystal-clear Dawki boating the next day.",
+      "baseline_crowd": 46,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "meghalayatourism",
+        "url": "https://www.instagram.com/meghalayatourism/",
+        "kind": "official_board",
+        "hashtag": "Meghalaya",
+        "hashtag_url": "https://www.instagram.com/explore/tags/meghalaya/",
+        "board_handle": "meghalayatourism",
+        "board_url": "https://www.instagram.com/meghalayatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=25.2512,91.6716",
+        "search": "https://www.google.com/search?q=Cherrapunji%20%26%20Double%20Decker%20Root%20Bridge%20Meghalaya%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "dylans-shillong",
+      "name": "Dylan’s Café",
+      "category": "cafe",
+      "subcategory": "Indie Music Cafe",
+      "state": "Meghalaya",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Shillong",
+      "lat": 25.5688,
+      "lng": 91.8942,
+      "image": "/assets/goa-cafe.jpg",
+      "price_tier": "$$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "10:30",
+          "21:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Open daily (check Tue) · Cozy acoustic & Bob Dylan vibe"
+      },
+      "best_window": "4:00 PM – 8:00 PM",
+      "peak_hours": [
+        17,
+        20
+      ],
+      "tags": [
+        "Live Music",
+        "Indie",
+        "Hot Chocolate",
+        "Cozy"
+      ],
+      "vibe_summary": "Shillong's soulful tribute to rock-and-roll culture with wooden interiors, hearty waffles, and rich winter cocoa.",
+      "insider_tip": "Try the slow-melted hot chocolate on chilly December evenings in Scotland of the East.",
+      "baseline_crowd": 58,
+      "wait_mins_base": 8,
+      "instagram": {
+        "handle": "dylans_cafe",
+        "url": "https://www.instagram.com/dylans_cafe/",
+        "kind": "official_venue",
+        "hashtag": "DylansCafeShillong",
+        "hashtag_url": "https://www.instagram.com/explore/tags/dylanscafeshillong/",
+        "board_handle": "meghalayatourism",
+        "board_url": "https://www.instagram.com/meghalayatourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=25.5688,91.8942",
+        "search": "https://www.google.com/search?q=Dylan%E2%80%99s%20Caf%C3%A9%20Meghalaya%20travel%20live%20info"
+      },
+      "wifi": "Good"
+    },
+    {
+      "id": "kaziranga-assam",
+      "name": "Kaziranga & Majuli Island",
+      "category": "place",
+      "subcategory": "Wildlife & River Island",
+      "state": "Assam",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Kaziranga / Jorhat",
+      "lat": 26.5775,
+      "lng": 93.1711,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "05:30",
+          "16:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Safaris open Nov–Apr · Crisp winter dawn mist"
+      },
+      "best_window": "5:30 AM – 9:30 AM",
+      "peak_hours": [
+        6,
+        15
+      ],
+      "tags": [
+        "UNESCO",
+        "Safari",
+        "Rhinos",
+        "Slow Travel"
+      ],
+      "vibe_summary": "UNESCO tall-grass floodplains sheltering two-thirds of the world's one-horned rhinos alongside serene Majuli Island.",
+      "insider_tip": "Book Central (Kohora) & Western (Bagori) jeep ranges separately for maximum wildlife sightings.",
+      "baseline_crowd": 47,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "assamtourism_official",
+        "url": "https://www.instagram.com/assamtourism_official/",
+        "kind": "official_board",
+        "hashtag": "Kaziranga",
+        "hashtag_url": "https://www.instagram.com/explore/tags/kaziranga/",
+        "board_handle": "assamtourism_official",
+        "board_url": "https://www.instagram.com/assamtourism_official/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=26.5775,93.1711",
+        "search": "https://www.google.com/search?q=Kaziranga%20%26%20Majuli%20Island%20Assam%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "gangtok-sikkim",
+      "name": "Tsomgo Lake & Gangtok",
+      "category": "place",
+      "subcategory": "Alpine Sikkim",
+      "state": "Sikkim",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "East Sikkim",
+      "lat": 27.3742,
+      "lng": 88.7619,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.8,
+      "hours": {
+        "default": [
+          "07:00",
+          "16:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Protected Area Permit needed · Snow blankets winter shores"
+      },
+      "best_window": "8:30 AM – 12:30 PM",
+      "peak_hours": [
+        10,
+        13
+      ],
+      "tags": [
+        "Glacial Lake",
+        "Himalayas",
+        "Monasteries",
+        "Snow"
+      ],
+      "vibe_summary": "Sacred emerald glacial lake perched at 3,753m, ringed by snowy ridges, yak trails, and buzzing prayer wheels.",
+      "insider_tip": "Carry passport-size photos and valid ID to arrange permits easily via registered Gangtok operators.",
+      "baseline_crowd": 52,
+      "wait_mins_base": 10,
+      "instagram": {
+        "handle": "tourism_sikkim",
+        "url": "https://www.instagram.com/tourism_sikkim/",
+        "kind": "official_board",
+        "hashtag": "Sikkim",
+        "hashtag_url": "https://www.instagram.com/explore/tags/sikkim/",
+        "board_handle": "tourism_sikkim",
+        "board_url": "https://www.instagram.com/tourism_sikkim/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=27.3742,88.7619",
+        "search": "https://www.google.com/search?q=Tsomgo%20Lake%20%26%20Gangtok%20Sikkim%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "tawang-arunachal",
+      "name": "Tawang Monastery & Sela Pass",
+      "category": "place",
+      "subcategory": "Eastern Himalayas",
+      "state": "Arunachal Pradesh",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Tawang",
+      "lat": 27.5861,
+      "lng": 91.8576,
+      "image": "/assets/india-himalayas.jpg",
+      "price_tier": "$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "17:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Inner Line Permit (ILP) required · Sela Pass snowy in Dec"
+      },
+      "best_window": "8:00 AM – 12:00 PM",
+      "peak_hours": [
+        9,
+        13
+      ],
+      "tags": [
+        "Monastery",
+        "Snow Pass",
+        "Offbeat",
+        "Himalayas"
+      ],
+      "vibe_summary": "India's largest monastery perched dramatically over glacial valleys, reached via high-altitude frozen Sela Pass.",
+      "insider_tip": "Apply for e-ILP online ahead of time; check winter road snow conditions before crossing Sela.",
+      "baseline_crowd": 29,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "arunachaltsm",
+        "url": "https://www.instagram.com/arunachaltsm/",
+        "kind": "official_board",
+        "hashtag": "Tawang",
+        "hashtag_url": "https://www.instagram.com/explore/tags/tawang/",
+        "board_handle": "arunachaltsm",
+        "board_url": "https://www.instagram.com/arunachaltsm/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=27.5861,91.8576",
+        "search": "https://www.google.com/search?q=Tawang%20Monastery%20%26%20Sela%20Pass%20Arunachal%20Pradesh%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "dzukou-nagaland",
+      "name": "Dzükou Valley & Kisama Heritage",
+      "category": "place",
+      "subcategory": "Emerald Valley Trek",
+      "state": "Nagaland",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Kohima",
+      "lat": 25.5579,
+      "lng": 94.0793,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "17:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "ILP required · Clear golden-frost views in winter"
+      },
+      "best_window": "7:00 AM – 11:00 AM",
+      "peak_hours": [
+        9,
+        13
+      ],
+      "tags": [
+        "Trekking",
+        "Offbeat",
+        "Valley",
+        "Culture"
+      ],
+      "vibe_summary": "Dramatic rolling amphitheater of wild bamboo hills and winding turquoise streams bordering Nagaland and Manipur.",
+      "insider_tip": "Start the Viswema trail before 7 AM with thermal layers for crisp sub-5°C highland winds.",
+      "baseline_crowd": 26,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "nagalandtourism",
+        "url": "https://www.instagram.com/nagalandtourism/",
+        "kind": "official_board",
+        "hashtag": "DzukouValley",
+        "hashtag_url": "https://www.instagram.com/explore/tags/dzukouvalley/",
+        "board_handle": "nagalandtourism",
+        "board_url": "https://www.instagram.com/nagalandtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=25.5579,94.0793",
+        "search": "https://www.google.com/search?q=Dz%C3%BCkou%20Valley%20%26%20Kisama%20Heritage%20Nagaland%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "loktak-manipur",
+      "name": "Loktak Lake & Phumdis",
+      "category": "place",
+      "subcategory": "Floating Lake",
+      "state": "Manipur",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Moirang / Imphal",
+      "lat": 24.5528,
+      "lng": 93.8147,
+      "image": "/assets/india-kerala.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "06:00",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Sunrise view from Sendra Hill · Clear winter skies"
+      },
+      "best_window": "6:30 AM – 9:30 AM",
+      "peak_hours": [
+        8,
+        16
+      ],
+      "tags": [
+        "Floating Islands",
+        "Offbeat",
+        "Sunrise",
+        "Nature"
+      ],
+      "vibe_summary": "Northeast India's largest freshwater lake dotted with floating circular moss islands and the world's only floating park.",
+      "insider_tip": "Climb Sendra Hill viewpoint right at dawn when fishermen paddle across mirror-flat mist.",
+      "baseline_crowd": 25,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "manipurtourism",
+        "url": "https://www.instagram.com/manipurtourism/",
+        "kind": "official_board",
+        "hashtag": "LoktakLake",
+        "hashtag_url": "https://www.instagram.com/explore/tags/loktaklake/",
+        "board_handle": "manipurtourism",
+        "board_url": "https://www.instagram.com/manipurtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=24.5528,93.8147",
+        "search": "https://www.google.com/search?q=Loktak%20Lake%20%26%20Phumdis%20Manipur%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "reiek-mizoram",
+      "name": "Reiek Peak & Vantawng Falls",
+      "category": "place",
+      "subcategory": "Cloud Ridge",
+      "state": "Mizoram",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Aizawl",
+      "lat": 23.6947,
+      "lng": 92.6054,
+      "image": "/assets/india-northeast.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "06:30",
+          "17:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "ILP required · Crisp panoramic hill ridges"
+      },
+      "best_window": "8:00 AM – 12:00 PM",
+      "peak_hours": [
+        10,
+        14
+      ],
+      "tags": [
+        "Offbeat",
+        "Views",
+        "Village",
+        "Quiet"
+      ],
+      "vibe_summary": "Sweeping mist-rimmed ridge soaring above Mizo valleys with tranquil bamboo trails and towering two-tier waterfalls.",
+      "insider_tip": "Combine with an evening stroll across quiet, spotless hillside lanes of Aizawl.",
+      "baseline_crowd": 22,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "mizoramtourism",
+        "url": "https://www.instagram.com/mizoramtourism/",
+        "kind": "official_board",
+        "hashtag": "Mizoram",
+        "hashtag_url": "https://www.instagram.com/explore/tags/mizoram/",
+        "board_handle": "mizoramtourism",
+        "board_url": "https://www.instagram.com/mizoramtourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=23.6947,92.6054",
+        "search": "https://www.google.com/search?q=Reiek%20Peak%20%26%20Vantawng%20Falls%20Mizoram%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "neermahal-tripura",
+      "name": "Neermahal & Ujjayanta Palace",
+      "category": "place",
+      "subcategory": "Water Palace",
+      "state": "Tripura",
+      "region": "northeast",
+      "goa_subregion": null,
+      "area": "Agartala / Melaghar",
+      "lat": 23.4956,
+      "lng": 91.3208,
+      "image": "/assets/india-kerala.jpg",
+      "price_tier": "$",
+      "rating": 4.7,
+      "hours": {
+        "default": [
+          "08:00",
+          "17:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Boat ferry across Rudrasagar Lake active till dusk"
+      },
+      "best_window": "3:30 PM – 5:30 PM",
+      "peak_hours": [
+        15,
+        17
+      ],
+      "tags": [
+        "Water Palace",
+        "Offbeat",
+        "Sunset",
+        "History"
+      ],
+      "vibe_summary": "Fairy-tale red-and-white royal water palace floating in the center of glassy Rudrasagar Lake.",
+      "insider_tip": "Catch the final boat ride around 4 PM for soft crimson reflections on the palace domes.",
+      "baseline_crowd": 28,
+      "wait_mins_base": 5,
+      "instagram": {
+        "handle": "tripuratourism",
+        "url": "https://www.instagram.com/tripuratourism/",
+        "kind": "official_board",
+        "hashtag": "Neermahal",
+        "hashtag_url": "https://www.instagram.com/explore/tags/neermahal/",
+        "board_handle": "tripuratourism",
+        "board_url": "https://www.instagram.com/tripuratourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=23.4956,91.3208",
+        "search": "https://www.google.com/search?q=Neermahal%20%26%20Ujjayanta%20Palace%20Tripura%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "radhanagar-andaman",
+      "name": "Radhanagar Beach (Swaraj Dweep)",
+      "category": "place",
+      "subcategory": "Coral Island Beach",
+      "state": "Andaman & Nicobar",
+      "region": "islands",
+      "goa_subregion": null,
+      "area": "Havelock Island",
+      "lat": 11.9845,
+      "lng": 92.9508,
+      "image": "/assets/india-andaman.jpg",
+      "price_tier": "Free",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:00"
+        ],
+        "is_24h": false,
+        "schedule_note": "Crystal calm December dive & swim visibility"
+      },
+      "best_window": "3:30 PM – 5:45 PM",
+      "peak_hours": [
+        16,
+        18
+      ],
+      "tags": [
+        "Turquoise",
+        "Sunset",
+        "Diving",
+        "Quiet"
+      ],
+      "vibe_summary": "Asia's celebrated ivory-sand crescent kissed by neon cyan waters and towering tropical rainforest canopy.",
+      "insider_tip": "Book Makruzz/Nautika morning ferries from Port Blair early during Christmas–NYE peak week.",
+      "baseline_crowd": 45,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "visitandamans",
+        "url": "https://www.instagram.com/visitandamans/",
+        "kind": "official_board",
+        "hashtag": "RadhanagarBeach",
+        "hashtag_url": "https://www.instagram.com/explore/tags/radhanagarbeach/",
+        "board_handle": "visitandamans",
+        "board_url": "https://www.instagram.com/visitandamans/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=11.9845,92.9508",
+        "search": "https://www.google.com/search?q=Radhanagar%20Beach%20%28Swaraj%20Dweep%29%20Andaman%20%26%20Nicobar%20travel%20live%20info"
+      }
+    },
+    {
+      "id": "agatti-lakshadweep",
+      "name": "Agatti & Bangaram Coral Atolls",
+      "category": "place",
+      "subcategory": "Turquoise Atoll",
+      "state": "Lakshadweep",
+      "region": "islands",
+      "goa_subregion": null,
+      "area": "Lakshadweep Islands",
+      "lat": 10.8588,
+      "lng": 72.1941,
+      "image": "/assets/india-andaman.jpg",
+      "price_tier": "$$$",
+      "rating": 4.9,
+      "hours": {
+        "default": [
+          "06:00",
+          "18:30"
+        ],
+        "is_24h": false,
+        "schedule_note": "Entry permit required · Glassy calm lagoon Dec–Apr"
+      },
+      "best_window": "7:00 AM – 4:30 PM",
+      "peak_hours": [
+        10,
+        15
+      ],
+      "tags": [
+        "Lagoon",
+        "Snorkeling",
+        "Island",
+        "Ultra Quiet"
+      ],
+      "vibe_summary": "Untouched coral ring islands floating inside electric aquamarine lagoons—India's closest answer to the Maldives.",
+      "insider_tip": "Apply for ePermit via Lakshadweep portal weeks ahead; December offers peak water clarity for reefs.",
+      "baseline_crowd": 18,
+      "wait_mins_base": 0,
+      "instagram": {
+        "handle": "lakshadweeptourism",
+        "url": "https://www.instagram.com/lakshadweeptourism/",
+        "kind": "official_board",
+        "hashtag": "Lakshadweep",
+        "hashtag_url": "https://www.instagram.com/explore/tags/lakshadweep/",
+        "board_handle": "lakshadweeptourism",
+        "board_url": "https://www.instagram.com/lakshadweeptourism/"
+      },
+      "external_links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=10.8588,72.1941",
+        "search": "https://www.google.com/search?q=Agatti%20%26%20Bangaram%20Coral%20Atolls%20Lakshadweep%20travel%20live%20info"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-hilltop-sunday",
+      "place_id": "hilltop-vagator",
+      "title": "HillTop Legendary Sunday Open Air",
+      "venue_name": "HillTop Goa",
+      "area": "Vagator",
+      "region": "north",
+      "genre": "Psy-Trance / Progressive",
+      "start_iso": "2026-12-27T16:00:00+05:30",
+      "end_iso": "2026-12-27T23:55:00+05:30",
+      "price_label": "₹1,500+",
+      "lineup": "International & Resident Goa Trance Lineup",
+      "status": "tonight",
+      "ticket_url": "https://www.google.com/search?q=HillTop+Goa+Sunday+Dec+27+2026",
+      "source_note": "Weekly Peak Season Calendar"
+    },
+    {
+      "id": "evt-salud-tonight",
+      "place_id": "salud-vagator",
+      "title": "Ozran After-Hours Techno Session",
+      "venue_name": "Salud Kitchen & Lounge",
+      "area": "Vagator",
+      "region": "north",
+      "genre": "Underground Techno",
+      "start_iso": "2026-12-27T00:00:00+05:30",
+      "end_iso": "2026-12-27T05:00:00+05:30",
+      "price_label": "₹1,000+",
+      "lineup": "Late-Night Resident Showcase",
+      "status": "live",
+      "ticket_url": "https://www.google.com/search?q=Salud+Goa+Vagator+events",
+      "source_note": "Peak Season Schedule"
+    },
+    {
+      "id": "evt-shiva-tue",
+      "place_id": "shiva-valley-anjuna",
+      "title": "Shiva Valley Tuesday Psy Ritual",
+      "venue_name": "Shiva Valley",
+      "area": "Anjuna",
+      "region": "north",
+      "genre": "Psy-Trance",
+      "start_iso": "2026-12-29T18:00:00+05:30",
+      "end_iso": "2026-12-30T03:30:00+05:30",
+      "price_label": "Free / Gate Fee",
+      "lineup": "Goa Psy Residents & Surprise Guests",
+      "status": "upcoming",
+      "ticket_url": "https://www.google.com/search?q=Shiva+Valley+Tuesday+Goa",
+      "source_note": "Weekly Ritual"
+    },
+    {
+      "id": "evt-hilltop-nye",
+      "place_id": "hilltop-vagator",
+      "title": "Enter The Void — 3-Day NYE Gathering",
+      "venue_name": "HillTop Goa",
+      "area": "Vagator",
+      "region": "north",
+      "genre": "Psychedelic / Prog Trance",
+      "start_iso": "2026-12-30T16:00:00+05:30",
+      "end_iso": "2027-01-01T23:55:00+05:30",
+      "price_label": "₹3,500+ (3-Day)",
+      "lineup": "Global Psy-Trance Headliners & 3D UV Decor",
+      "status": "upcoming",
+      "ticket_url": "https://www.google.com/search?q=HillTop+Enter+The+Void+NYE+2026+Goa",
+      "source_note": "Verified Dec 2026 Listing"
+    },
+    {
+      "id": "evt-anjunadeep-nye",
+      "place_id": "thalassa-ashwem",
+      "title": "Anjunadeep Open Air Goa — NYE Beachfront",
+      "venue_name": "Thalassa Beach Boutique Resort",
+      "area": "Ashwem",
+      "region": "north",
+      "genre": "Melodic House / Deep Tech",
+      "start_iso": "2026-12-31T16:00:00+05:30",
+      "end_iso": "2027-01-01T01:30:00+05:30",
+      "price_label": "₹4,000+",
+      "lineup": "David Phimister · Quivver · Nicky Elisabeth",
+      "status": "upcoming",
+      "ticket_url": "https://www.google.com/search?q=Anjunadeep+Open+Air+Goa+Thalassa+Dec+31+2026",
+      "source_note": "Verified Dec 2026 Listing"
+    },
+    {
+      "id": "evt-raeeth-nye",
+      "place_id": "raeeth-vagator",
+      "title": "New Year 2027 Presented by Raeeth",
+      "venue_name": "Raeeth",
+      "area": "Vagator",
+      "region": "north",
+      "genre": "House / Techno / Luxury Production",
+      "start_iso": "2026-12-31T19:00:00+05:30",
+      "end_iso": "2027-01-01T04:00:00+05:30",
+      "price_label": "₹4,500+",
+      "lineup": "Immersive LED Stage & Touring DJs",
+      "status": "upcoming",
+      "ticket_url": "https://www.google.com/search?q=Raeeth+New+Year+2027+Goa+tickets",
+      "source_note": "Verified Dec 2026 Listing"
+    },
+    {
+      "id": "evt-rann-utsav",
+      "place_id": "rann-of-kutch",
+      "title": "Rann Utsav — White Desert Full Moon Nights",
+      "venue_name": "Dhordo Tent City",
+      "area": "Kutch",
+      "region": "west",
+      "genre": "Folk / Cultural / Stargazing",
+      "start_iso": "2026-12-27T17:00:00+05:30",
+      "end_iso": "2026-12-27T22:30:00+05:30",
+      "price_label": "Permit / Package",
+      "lineup": "Kutchi Folk Ensembles & Desert Crafts Bazaar",
+      "status": "tonight",
+      "ticket_url": "https://www.instagram.com/gujarattourism/",
+      "source_note": "Official Season Calendar"
+    },
+    {
+      "id": "evt-park-street-nye",
+      "place_id": "flurys-kolkata",
+      "title": "Park Street Christmas & NYE Illumination Walk",
+      "venue_name": "Park Street Promenade",
+      "area": "Kolkata",
+      "region": "east",
+      "genre": "Live Brass / Festive Street",
+      "start_iso": "2026-12-27T18:00:00+05:30",
+      "end_iso": "2026-12-31T23:55:00+05:30",
+      "price_label": "Free Street Access",
+      "lineup": "Heritage Choirs, Cafes & Carnival Lights",
+      "status": "tonight",
+      "ticket_url": "https://www.instagram.com/wbtourismofficial/",
+      "source_note": "Annual Winter Festival"
+    },
+    {
+      "id": "evt-bastian-nye",
+      "place_id": "bastian-mumbai",
+      "title": "Skyline NYE 2027 — 48th Floor Countdown",
+      "venue_name": "Bastian – At The Top",
+      "area": "Dadar West, Mumbai",
+      "region": "west",
+      "genre": "House / Luxury Club",
+      "start_iso": "2026-12-31T21:00:00+05:30",
+      "end_iso": "2027-01-01T02:30:00+05:30",
+      "price_label": "Table Min Spend",
+      "lineup": "Resident DJs & Mumbai Skyline Fireworks",
+      "status": "upcoming",
+      "ticket_url": "https://www.instagram.com/bastianmumbai/",
+      "source_note": "Check @bastianmumbai"
+    }
+  ],
+  "seed_checkins": [
+    {
+      "place_id": "salud-vagator",
+      "author": "Rohan M.",
+      "crowd_level": "buzzing",
+      "wait_mins": 10,
+      "vibe_note": "Red lights on, crisp sound system, deep rolling techno right now. Easy entry if you come before 2 AM.",
+      "tag": "Music",
+      "minutes_ago": 9
+    },
+    {
+      "place_id": "raeeth-vagator",
+      "author": "Meera K.",
+      "crowd_level": "packed",
+      "wait_mins": 25,
+      "vibe_note": "Inside floor is electric post-midnight! Closed shoes enforced at the main rope.",
+      "tag": "Queue",
+      "minutes_ago": 18
+    },
+    {
+      "place_id": "curlies-anjuna",
+      "author": "Arjun S.",
+      "crowd_level": "buzzing",
+      "wait_mins": 8,
+      "vibe_note": "Warm sea breeze on the upper deck, solid mix of tourists & locals, chill security.",
+      "tag": "Vibe",
+      "minutes_ago": 27
+    },
+    {
+      "place_id": "club-cubana-arpora",
+      "author": "Tanya D.",
+      "crowd_level": "packed",
+      "wait_mins": 22,
+      "vibe_note": "Jeep shuttle moving steady from the base gate. Neon pool deck completely packed.",
+      "tag": "Crowd",
+      "minutes_ago": 35
+    },
+    {
+      "place_id": "gshot-assagao",
+      "author": "Kabir V.",
+      "crowd_level": "chill",
+      "wait_mins": 5,
+      "vibe_note": "Earlier today: clean single-origin pour-overs, super fast Wi-Fi, easy morning seating.",
+      "tag": "Coffee",
+      "minutes_ago": 75
+    },
+    {
+      "place_id": "eva-cafe-anjuna",
+      "author": "Naina R.",
+      "crowd_level": "packed",
+      "wait_mins": 20,
+      "vibe_note": "Sunset slot filled up fast—go around 9:15 AM if you want front cliffside chairs without waiting.",
+      "tag": "Tip",
+      "minutes_ago": 120
+    },
+    {
+      "place_id": "palolem-beach",
+      "author": "Dev P.",
+      "crowd_level": "chill",
+      "wait_mins": 0,
+      "vibe_note": "Crystal calm water and gentle swell this afternoon. Quiet northern curve feels magical.",
+      "tag": "Beach",
+      "minutes_ago": 140
+    },
+    {
+      "place_id": "fontainhas-panaji",
+      "author": "Ananya G.",
+      "crowd_level": "chill",
+      "wait_mins": 0,
+      "vibe_note": "Warm evening lanterns along Rue de Ourem, super peaceful post-sunset walk.",
+      "tag": "Heritage",
+      "minutes_ago": 165
+    },
+    {
+      "place_id": "taj-mahal-agra",
+      "author": "Riya S.",
+      "crowd_level": "chill",
+      "wait_mins": 15,
+      "vibe_note": "Fog clears fast past 8 AM—golden pink marble light right at dawn.",
+      "tag": "View",
+      "minutes_ago": 48
+    },
+    {
+      "place_id": "toit-bengaluru",
+      "author": "Siddharth R.",
+      "crowd_level": "packed",
+      "wait_mins": 25,
+      "vibe_note": "Tintin Wit fresh on tap, lively Saturday-night buzz across all floors.",
+      "tag": "Crowd",
+      "minutes_ago": 31
+    },
+    {
+      "place_id": "bastian-mumbai",
+      "author": "Ananya M.",
+      "crowd_level": "packed",
+      "wait_mins": 20,
+      "vibe_note": "48th-floor skyline glowing—reservations strongly checked at the lobby.",
+      "tag": "Vibe",
+      "minutes_ago": 22
+    },
+    {
+      "place_id": "cherrapunji-meghalaya",
+      "author": "Kabir N.",
+      "crowd_level": "quiet",
+      "wait_mins": 0,
+      "vibe_note": "Dry crisp winter air, Dawki river water clarity looks surreal right now.",
+      "tag": "Tip",
+      "minutes_ago": 95
+    },
+    {
+      "place_id": "pangong-ladakh",
+      "author": "Tenzin L.",
+      "crowd_level": "quiet",
+      "wait_mins": 0,
+      "vibe_note": "Sub-zero wind but blinding crystal skies—edges of lake starting to freeze!",
+      "tag": "Weather",
+      "minutes_ago": 110
+    }
+  ]
+}

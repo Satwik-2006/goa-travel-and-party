@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Dependencies & build artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime local database (auto-created & seeded on startup)
+data/goa_live.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

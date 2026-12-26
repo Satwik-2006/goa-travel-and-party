@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en" data-theme="dusk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INDIA &amp; GOA NOW — Real-Time Destinations, Parties, Cafes &amp; Instagram Handles</title>
+    <meta
+      name="description"
+      content="Real-time India & Goa travel guide covering all 28 states and 8 UTs with live IST hours, crowd pulses, weather & sea telemetry, December lineups, and verified Instagram handles."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Top Sticky Navigation -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a href="#top" class="brand" id="brandHome">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">INDIA <strong>NOW</strong></span>
+          <span class="brand-sub">Goa + All 36 States/UTs</span>
+        </a>
+
+        <div class="live-clock-pill" title="Real-time India Standard Time & SSE stream status">
+          <span class="stream-dot" id="streamDot"></span>
+          <span class="mono" id="istClock">--:--:-- IST</span>
+          <span class="pill-sep">·</span>
+          <span id="streamStatus" class="stream-label">Connecting</span>
+        </div>
+
+        <nav class="nav-links" aria-label="Main sections">
+          <button class="nav-pill is-active" data-nav="all">All India</button>
+          <button class="nav-pill" data-nav="party">Parties</button>
+          <button class="nav-pill" data-nav="cafe">Cafes</button>
+          <button class="nav-pill" data-nav="place">Places</button>
+          <a href="#live-map-section" class="nav-pill nav-link">Map</a>
+          <a href="#instagram-hub-section" class="nav-pill nav-link">@IG Hub</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="btn btn-ghost btn-sm ig-nav-btn" id="openIgHubBtn" title="Browse all 36 official India State & UT Instagram handles">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            <span class="hide-sm">IG Handles</span>
+          </button>
+          <button class="btn btn-ghost btn-sm" id="openDiscoverBtn" title="Search live OpenStreetMap places across India">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span class="hide-sm">OSM Live</span>
+          </button>
+          <button class="btn btn-ghost btn-sm" id="openSavedBtn" title="View saved itinerary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span class="badge-count" id="savedCount">0</span>
+          </button>
+          <button class="btn btn-ghost btn-sm icon-btn" id="themeToggle" title="Toggle Coastal Dusk / Konkan Day theme" aria-label="Toggle theme">
+            <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+          <button class="btn btn-primary btn-sm" id="openCheckinBtn">
+            <span class="pulse-ring-mini"></span>
+            Drop Vibe
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Editorial Full-Bleed Hero -->
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-inner container">
+          <div class="hero-meta-row">
+            <span class="eyebrow" id="heroKicker">
+              <span class="live-dot-inline"></span> After-Hours Pulse · All India
+            </span>
+            <span class="hero-date mono" id="heroDate">Sunday · Dec 27, 2026</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">India &amp; Goa after midnight.</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Real-time status across all 28 states &amp; 8 union territories—with Goa nightlife, iconic Indian wonders, specialty cafes, and verified Instagram handles.
+          </p>
+
+          <!-- Unified Command Search & Quick Filter Bar -->
+          <div class="search-panel">
+            <div class="search-input-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search Goa, Taj Mahal, Ladakh, @hilltopgoa, Kerala, cafes, forts..."
+                autocomplete="off"
+              />
+              <button class="search-clear hidden" id="searchClear" aria-label="Clear search">✕</button>
+            </div>
+            <div class="quick-chips" id="quickChips">
+              <button class="chip" data-filter-toggle="openOnly">
+                <span class="chip-dot dot-open"></span> Open Now
+              </button>
+              <button class="chip" data-region="goa">Goa Live</button>
+              <button class="chip" data-region="north">North</button>
+              <button class="chip" data-region="west">West</button>
+              <button class="chip" data-region="south">South</button>
+              <button class="chip" data-region="east">East</button>
+              <button class="chip" data-region="northeast">Northeast</button>
+              <button class="chip" data-region="central">Central</button>
+              <button class="chip" data-region="islands">Islands</button>
+              <span class="chip-divider"></span>
+              <button class="chip" data-category="party">Parties</button>
+              <button class="chip" data-category="cafe">Cafes</button>
+              <button class="chip" data-category="place">Places</button>
+            </div>
+          </div>
+
+          <!-- Instant Live Counters -->
+          <div class="hero-stats" id="heroStats">
+            <div class="stat-item">
+              <span class="stat-value mono" id="statOpen">--</span>
+              <span class="stat-label">Open right now</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value mono" id="statStates">36</span>
+              <span class="stat-label">States &amp; UTs covered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value mono" id="statTotal">--</span>
+              <span class="stat-label">Destinations &amp; IG handles</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value mono" id="statWave">--</span>
+              <span class="stat-label">Goa sea swell</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live India Weather & Marine Telemetry Ribbon -->
+      <section class="telemetry-section container" aria-label="Live India weather and coastal conditions">
+        <div class="telemetry-card">
+          <div class="telemetry-header">
+            <div class="zone-tabs" id="weatherZoneTabs">
+              <button class="zone-tab is-active" data-zone="goa">Goa</button>
+              <button class="zone-tab" data-zone="delhi">Delhi/Agra</button>
+              <button class="zone-tab" data-zone="jaipur">Jaipur</button>
+              <button class="zone-tab" data-zone="mumbai">Mumbai</button>
+              <button class="zone-tab" data-zone="bengaluru">Bengaluru</button>
+              <button class="zone-tab" data-zone="kerala">Kerala</button>
+              <button class="zone-tab" data-zone="ladakh">Ladakh</button>
+              <button class="zone-tab" data-zone="varanasi">Varanasi</button>
+              <button class="zone-tab" data-zone="shillong">Shillong</button>
+              <button class="zone-tab" data-zone="andaman">Andaman</button>
+            </div>
+            <div class="telemetry-source">
+              <span class="source-pill" id="weatherSourcePill">Syncing weather…</span>
+              <button class="btn-icon-subtle" id="refreshWeatherBtn" title="Refresh live weather">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="telemetry-grid" id="weatherTelemetry">
+            <div class="telemetry-metric metric-primary">
+              <span class="metric-label">Air Temp</span>
+              <strong class="metric-val mono" id="wxTemp">--°C</strong>
+              <span class="metric-sub" id="wxCondition">Loading live telemetry…</span>
+            </div>
+            <div class="telemetry-metric">
+              <span class="metric-label" id="wxWaveLabel">Sea &amp; Swell</span>
+              <strong class="metric-val mono" id="wxWave">-- m</strong>
+              <span class="metric-sub" id="wxSeaMeta">SST --°C</span>
+            </div>
+            <div class="telemetry-metric">
+              <span class="metric-label">Wind / Gusts</span>
+              <strong class="metric-val mono" id="wxWind">-- km/h</strong>
+              <span class="metric-sub" id="wxHumidity">Humidity --%</span>
+            </div>
+            <div class="telemetry-metric">
+              <span class="metric-label" id="wxSunLabel">Sunset</span>
+              <strong class="metric-val mono" id="wxSunTime">--:--</strong>
+              <span class="metric-sub" id="wxSunCountdown">--</span>
+            </div>
+            <div class="telemetry-metric">
+              <span class="metric-label" id="wxRatingLabel">Travel Rating</span>
+              <strong class="metric-val metric-badge" id="wxSwim">--</strong>
+              <span class="metric-sub" id="wxUv">Peak UV --</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Peak Season Advisories -->
+      <section class="advisories-section container" id="advisoriesSection">
+        <div class="advisories-strip" id="advisoriesStrip"></div>
+      </section>
+
+      <!-- Open Right Now Radar Rail -->
+      <section class="section container" id="radarSection">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Calculated live in IST</span>
+            <h2 class="section-title">Open &amp; buzzing right now</h2>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="seeAllOpenBtn">Filter all open spots →</button>
+        </div>
+        <div class="radar-rail" id="radarRail"></div>
+      </section>
+
+      <!-- Interactive Live Map + Real-Time Pulse Feed -->
+      <section class="section container" id="live-map-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Pan-India radar &amp; SSE stream</span>
+            <h2 class="section-title">Live India Radar &amp; Crowd Pulse</h2>
+          </div>
+          <div class="map-region-controls">
+            <button class="chip chip-sm is-active" data-map-jump="all">All India</button>
+            <button class="chip chip-sm" data-map-jump="goa">Goa</button>
+            <button class="chip chip-sm" data-map-jump="north">North</button>
+            <button class="chip chip-sm" data-map-jump="west">West</button>
+            <button class="chip chip-sm" data-map-jump="south">South</button>
+            <button class="chip chip-sm" data-map-jump="east">East</button>
+            <button class="chip chip-sm" data-map-jump="northeast">Northeast</button>
+            <button class="chip chip-sm" data-map-jump="islands">Islands</button>
+            <button class="chip chip-sm" id="locateMeBtn">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              Near Me
+            </button>
+          </div>
+        </div>
+
+        <div class="bento-live">
+          <!-- Interactive Map Canvas -->
+          <div class="map-card">
+            <div class="map-legend-bar">
+              <span class="legend-item"><i class="dot dot-party"></i> Parties</span>
+              <span class="legend-item"><i class="dot dot-cafe"></i> Cafes</span>
+              <span class="legend-item"><i class="dot dot-place"></i> Travel Places</span>
+              <span class="legend-item" id="osmLayerLegend" style="display:none"><i class="dot dot-osm"></i> OSM Live</span>
+              <span class="map-mode-note mono" id="mapEngineNote">Interactive Map</span>
+            </div>
+            <div id="goaMap" class="goa-map" aria-label="Interactive map of India & Goa destinations"></div>
+            <div id="svgMapFallback" class="svg-map-fallback hidden" aria-label="Interactive vector map of India"></div>
+          </div>
+
+          <!-- Real-time SSE Crowd Pulse Feed -->
+          <aside class="pulse-card" aria-label="Live crowd pulse stream">
+            <div class="pulse-header">
+              <div>
+                <h3 class="pulse-title">
+                  <span class="pulse-live-dot"></span> Live Pulse Feed
+                </h3>
+                <p class="pulse-sub" id="pulseMeta">Streaming updates via SSE</p>
+              </div>
+              <div class="segmented-sm" role="group" aria-label="Pulse feed source filter">
+                <button class="seg-btn is-active" data-pulse-mode="all">All</button>
+                <button class="seg-btn" data-pulse-mode="real">Real only</button>
+              </div>
+            </div>
+            <div class="pulse-list" id="pulseList"></div>
+            <div class="pulse-footer">
+              <button class="btn btn-primary btn-block" id="pulseDropBtn">
+                + Post Live Crowd / DJ Update
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Parties Tonight & Dec 2026 NYE Lineups -->
+      <section class="section container" id="parties-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Peak season calendar · Dec 2026</span>
+            <h2 class="section-title">Parties, Festivals &amp; NYE Lineups</h2>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="openPostEventBtn">+ Drop Party / Festival</button>
+        </div>
+        <div class="events-grid" id="eventsGrid"></div>
+      </section>
+
+      <!-- Full Curated Pan-India & Goa Directory -->
+      <section class="section container" id="directory-section">
+        <div class="section-head directory-head">
+          <div>
+            <span class="section-kicker" id="directoryKicker">All 28 States &amp; 8 Union Territories</span>
+            <h2 class="section-title" id="directoryTitle">All India Destinations</h2>
+          </div>
+          <div class="directory-controls">
+            <span class="result-count mono" id="resultCount">-- spots</span>
+            <select id="stateFilterSelect" class="select-control" aria-label="Filter by state or UT">
+              <option value="all">All 36 States / UTs</option>
+            </select>
+            <select id="sortSelect" class="select-control" aria-label="Sort spots">
+              <option value="smart">Smart Live Pick</option>
+              <option value="open">Open Right Now</option>
+              <option value="quiet">Least Crowded</option>
+              <option value="rating">Top Rated</option>
+              <option value="nearest">Nearest to Me</option>
+            </select>
+            <button class="btn btn-ghost btn-sm hidden" id="resetFiltersBtn">Reset</button>
+          </div>
+        </div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <h3>No matching destinations</h3>
+          <p>Try clearing a filter, or search live OpenStreetMap for places anywhere in India.</p>
+          <div class="empty-actions">
+            <button class="btn btn-ghost" id="emptyResetBtn">Reset Filters</button>
+            <button class="btn btn-primary" id="emptyDiscoverBtn">Search OSM Live</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Official Instagram Hub: All 28 States + 8 UTs -->
+      <section class="section container" id="instagram-hub-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Verified official handles · Reels &amp; Stories</span>
+            <h2 class="section-title">Instagram Tourism Hub (All 36 States &amp; UTs)</h2>
+          </div>
+          <div class="directory-controls">
+            <input
+              type="search"
+              id="igHubSearch"
+              class="select-control"
+              placeholder="Filter state or @handle..."
+              style="min-width:210px;"
+            />
+            <a class="btn btn-primary btn-sm ig-gradient-btn" href="https://www.instagram.com/incredibleindia/" target="_blank" rel="noopener">
+              @incredibleindia ↗
+            </a>
+          </div>
+        </div>
+        <div class="ig-grid" id="igHubGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-dot"></span>
+            <span class="brand-text">INDIA <strong>NOW</strong></span>
+          </div>
+          <p class="footer-note">
+            Real-time Pan-India &amp; Goa travel hub featuring all 28 states &amp; 8 union territories, verified Instagram handles &amp; hashtags, Open-Meteo weather/marine telemetry, OpenStreetMap live search, and SSE-powered crowd reports.
+          </p>
+        </div>
+        <div class="footer-transparency">
+          <strong>Live Data &amp; Instagram Transparency</strong>
+          <p>
+            Venue handles link directly to verified Instagram profiles; natural monuments &amp; heritage sites link to their official State/UT Tourism Board handle + live hashtag explorer. Ambient starter check-ins carry a <em>Live Sim</em> chip and can be filtered out using <strong>Real only</strong>.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Spot Detail Slide-Over Drawer -->
+    <div class="backdrop hidden" id="detailBackdrop"></div>
+    <aside class="drawer hidden" id="detailDrawer" aria-label="Destination details"></aside>
+
+    <!-- Saved Itinerary Drawer -->
+    <aside class="drawer hidden" id="savedDrawer" aria-label="Saved trip plan"></aside>
+
+    <!-- Modal Container -->
+    <div class="modal-backdrop hidden" id="modalBackdrop">
+      <!-- Check-in Modal -->
+      <div class="modal hidden" id="checkinModal" role="dialog" aria-modal="true" aria-labelledby="checkinModalTitle">
+        <div class="modal-head">
+          <div>
+            <span class="section-kicker">Broadcasts live via SSE</span>
+            <h3 id="checkinModalTitle">Drop a Live Vibe Check</h3>
+          </div>
+          <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+        </div>
+        <form id="checkinForm" class="modal-body">
+          <label class="field">
+            <span>Where are you?</span>
+            <select id="ciPlace" required></select>
+          </label>
+          <div class="field">
+            <span>Crowd right now</span>
+            <div class="crowd-picker" id="crowdPicker">
+              <button type="button" class="crowd-opt" data-crowd="quiet">😌 Quiet</button>
+              <button type="button" class="crowd-opt" data-crowd="chill">🌴 Chill</button>
+              <button type="button" class="crowd-opt is-selected" data-crowd="buzzing">🔥 Buzzing</button>
+              <button type="button" class="crowd-opt" data-crowd="packed">⚡ Packed</button>
+            </div>
+          </div>
+          <div class="field-row">
+            <label class="field">
+              <span>Wait time (<strong id="waitLabel" class="mono">10 min</strong>)</span>
+              <input type="range" id="ciWait" min="0" max="60" step="5" value="10" />
+            </label>
+            <label class="field">
+              <span>Report tag</span>
+              <select id="ciTag">
+                <option value="Vibe">Vibe</option>
+                <option value="Music">Music / DJ</option>
+                <option value="Queue">Queue / Entry</option>
+                <option value="Coffee">Coffee / Wi-Fi</option>
+                <option value="Weather">Weather / Views</option>
+                <option value="Traffic">Traffic</option>
+                <option value="Tip">Insider Tip</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>What’s happening right now?</span>
+            <textarea id="ciNote" rows="3" maxlength="220" required placeholder="e.g., Clear mountain skies, sunset table wait is 15 mins, awesome DJ set..."></textarea>
+          </label>
+          <label class="field">
+            <span>Your first name / handle (optional)</span>
+            <input type="text" id="ciAuthor" maxlength="30" placeholder="India Explorer" />
+          </label>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+            <button type="submit" class="btn btn-primary">Broadcast Live</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Post Event / Party Modal -->
+      <div class="modal hidden" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="eventModalTitle">
+        <div class="modal-head">
+          <div>
+            <span class="section-kicker">Community drop · live SSE</span>
+            <h3 id="eventModalTitle">Post a Party, Festival or Pop-Up</h3>
+          </div>
+          <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+        </div>
+        <form id="eventForm" class="modal-body">
+          <label class="field">
+            <span>Event title</span>
+            <input type="text" id="evTitle" required maxlength="78" placeholder="e.g., Secret Sunset Vinyl Session" />
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Venue name</span>
+              <input type="text" id="evVenue" required maxlength="58" placeholder="e.g., Ozran Cliff / Indiranagar" />
+            </label>
+            <label class="field">
+              <span>City / Area</span>
+              <input type="text" id="evArea" required maxlength="30" value="Vagator" />
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field">
+              <span>Region</span>
+              <select id="evRegion">
+                <option value="goa">Goa</option>
+                <option value="north">North India</option>
+                <option value="west">West India</option>
+                <option value="south">South India</option>
+                <option value="east">East India</option>
+                <option value="northeast">Northeast</option>
+                <option value="central">Central India</option>
+                <option value="islands">Islands</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Music / Category</span>
+              <input type="text" id="evGenre" value="House / Techno" maxlength="38" />
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field">
+              <span>Starts (IST)</span>
+              <input type="datetime-local" id="evStart" required />
+            </label>
+            <label class="field">
+              <span>Entry / Price</span>
+              <input type="text" id="evPrice" value="₹1,000+ / Guestlist" maxlength="26" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Lineup / Note</span>
+            <input type="text" id="evLineup" placeholder="Resident DJs, festival lineup, @handle..." maxlength="98" />
+          </label>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+            <button type="submit" class="btn btn-primary">Publish Event</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Live OpenStreetMap Discovery Modal -->
+      <div class="modal modal-wide hidden" id="discoverModal" role="dialog" aria-modal="true" aria-labelledby="discoverModalTitle">
+        <div class="modal-head">
+          <div>
+            <span class="section-kicker">OpenStreetMap Overpass live query</span>
+            <h3 id="discoverModalTitle">Discover Live Places Across India</h3>
+          </div>
+          <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <form id="discoverForm" class="discover-bar">
+            <select id="discCategory" class="select-control">
+              <option value="cafe">Cafes</option>
+              <option value="party">Clubs &amp; Bars</option>
+              <option value="place">Beaches &amp; Attractions</option>
+            </select>
+            <select id="discRegion" class="select-control">
+              <option value="goa">Goa</option>
+              <option value="north">North India</option>
+              <option value="west">West India</option>
+              <option value="south">South India</option>
+              <option value="east">East India</option>
+              <option value="northeast">Northeast</option>
+              <option value="central">Central India</option>
+              <option value="islands">Islands</option>
+              <option value="all">All India</option>
+            </select>
+            <input type="text" id="discQuery" placeholder="Optional filter (e.g., Manali, coffee, fort)" />
+            <button type="submit" class="btn btn-primary">Fetch Live</button>
+          </form>
+          <div class="discover-status" id="discoverStatus">
+            Search live OpenStreetMap nodes across any region of India and pin extra cafes, beaches, and nightlife onto the map.
+          </div>
+          <div class="discover-results" id="discoverResults"></div>
+        </div>
+      </div>
+
+      <!-- Instagram Handles Quick Modal -->
+      <div class="modal modal-wide hidden" id="igModal" role="dialog" aria-modal="true" aria-labelledby="igModalTitle">
+        <div class="modal-head">
+          <div>
+            <span class="section-kicker">All 28 States, 8 UTs &amp; featured venues</span>
+            <h3 id="igModalTitle">Verified Instagram Handles Directory</h3>
+          </div>
+          <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="segmented-sm" style="align-self:flex-start;">
+            <button class="seg-btn is-active" data-ig-tab="boards">36 State/UT Boards</button>
+            <button class="seg-btn" data-ig-tab="venues">Featured Venues &amp; Cafes</button>
+          </div>
+          <input type="search" id="igModalSearch" class="select-control" placeholder="Search destination, state or @handle..." />
+          <div class="ig-modal-grid" id="igModalResults"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Real-time SSE Toast Stack -->
+    <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+    <!-- Mobile Bottom Bar -->
+    <nav class="mobile-bar" aria-label="Quick navigation">
+      <button class="mobile-btn is-active" data-nav="all">Explore</button>
+      <a href="#live-map-section" class="mobile-btn">Map</a>
+      <button class="mobile-btn mobile-cta" id="mobileCheckinBtn">+ Vibe</button>
+      <a href="#instagram-hub-section" class="mobile-btn">@IG Hub</a>
+      <button class="mobile-btn" id="mobileSavedBtn">Saved</button>
+    </nav>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
